@@ -1,0 +1,15 @@
+# Termux / node
+node_modules/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Freebuff local marker
+.freebuff/
+
+# Temp
+/tmp/

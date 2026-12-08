@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teclados 60% em promoção — magnéticos e mecânicos</title>
+  <meta name="description" content="Comparador de promoções de teclados 60% magnéticos e mecânicos com preços, avaliações e links das lojas." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <div class="brandmark">
+        <span class="dot"></span>
+        <span>Radar 60%</span>
+      </div>
+      <h1>Teclados <em>60%</em> em promoção</h1>
+      <p class="sub">
+        Magnéticos (Hall Effect) e mecânicos, coletados direto das lojas.
+        Preços de referência — confirme sempre na página da oferta.
+      </p>
+      <div class="stats" id="stats"></div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <nav class="tabs" id="tabs" role="tablist"></nav>
+
+    <section class="controls">
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+        <input id="q" type="search" placeholder="Buscar marca, modelo, switch…" autocomplete="off" />
+      </label>
+      <label class="select">
+        <span>Loja</span>
+        <select id="store">
+          <option value="all">Todas as lojas</option>
+        </select>
+      </label>
+      <label class="select">
+        <span>Ordenar</span>
+        <select id="sort">
+          <option value="price">Menor preço</option>
+          <option value="discount">Maior desconto</option>
+          <option value="rating">Melhor avaliado</option>
+          <option value="name">Nome (A–Z)</option>
+        </select>
+      </label>
+      <label class="toggle">
+        <input type="checkbox" id="onlyDiscount" />
+        <span>Só com desconto</span>
+      </label>
+    </section>
+
+    <p class="resultline" id="resultline"></p>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>Nenhum teclado encontrado com esses filtros.</p>
+
+    <section class="stores">
+      <h2>Lojas monitoradas</h2>
+      <p class="muted" id="sourcenote"></p>
+      <p class="muted">
+        Pichau, Terabyte e Mercado Livre bloqueiam a coleta automática (proteção anti-bot), por isso
+        não entram com preço. Os atalhos abaixo abrem a busca já filtrada nessas lojas:
+      </p>
+      <div class="storelinks">
+        <a class="store" href="https://www.pichau.com.br/busca?q=teclado%20magnetico%2060" target="_blank" rel="noopener">
+          <strong>Pichau</strong><span>teclado magnético 60%</span>
+        </a>
+        <a class="store" href="https://www.pichau.com.br/busca?q=teclado%20mecanico%2060" target="_blank" rel="noopener">
+          <strong>Pichau</strong><span>teclado mecânico 60%</span>
+        </a>
+        <a class="store" href="https://www.terabyteshop.com.br/busca?str=teclado%20magnetico%2060" target="_blank" rel="noopener">
+          <strong>Terabyte</strong><span>teclado magnético 60%</span>
+        </a>
+        <a class="store" href="https://lista.mercadolivre.com.br/teclado-magnetico-60" target="_blank" rel="noopener">
+          <strong>Mercado Livre</strong><span>teclado magnético 60%</span>
+        </a>
+        <a class="store" href="https://lista.mercadolivre.com.br/teclado-mecanico-60" target="_blank" rel="noopener">
+          <strong>Mercado Livre</strong><span>teclado mecânico 60%</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p id="updated"></p>
+      <p class="muted">
+        Para atualizar os preços rode <code>bun scraper/fetch-prices.mjs</code> e recarregue a página.
+      </p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
