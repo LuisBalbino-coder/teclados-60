@@ -12,4 +12,6 @@ Thumbs.db
 .freebuff/
 
 # Temp
-/tmp/
+/tmp/minecraft-paper-termux/
+minecraft-server/
+preview.png

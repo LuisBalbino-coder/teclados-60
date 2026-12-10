@@ -79,7 +79,7 @@
       el.store.appendChild(opt);
     });
 
-  const genericBrands = new Set(["KaBuM", "teclado", "60", "switch", "gamer", "rgb", "magnetico", "mecanico", "para", "com", "de", "usb", "preto", "branco", "cinza", "fio", "led", "jogos", "semi", "compacto", "fizz", "gaming", "congratulations", "inalambrico", "rick", "ziggy", "kalkan", "outemu"]);
+  const genericBrands = new Set(["KaBuM", "teclado", "60", "switch", "gamer", "rgb", "magnetico", "mecanico", "para", "com", "de", "usb", "preto", "branco", "cinza", "fio", "led", "jogos", "semi", "compacto", "fizz", "gaming", "congratulations", "inalambrico", "rick", "ziggy", "kalkan", "outemu", "mouse", "controle", "xbox", "playstation", "ps5", "ps4", "series", "dualsense", "dualshock", "sem", "wireless", "bluetooth", "gaming"]);
   const brandCount = items.reduce((acc, i) => {
     const b = i.brand || i.store;
     if (genericBrands.has(b)) return acc;
@@ -99,9 +99,21 @@
     });
 
   const TYPES = [
-    { id: "magnetico", label: "Magnéticos (Hall Effect)" },
-    { id: "mecanico", label: "Mecânicos" },
+    { id: "magnetico", label: "Teclados Magnéticos" },
+    { id: "mecanico", label: "Teclados Mecânicos" },
+    { id: "mouse", label: "Mouse Gamer" },
+    { id: "controle-xbox", label: "Controle Xbox" },
+    { id: "controle-ps", label: "Controle PlayStation" },
   ];
+
+  function kindLabel(type) {
+    if (type === "magnetico") return "magnético";
+    if (type === "mecanico") return "mecânico";
+    if (type === "mouse") return "mouse";
+    if (type === "controle-xbox") return "xbox";
+    if (type === "controle-ps") return "playstation";
+    return type || "";
+  }
 
   /* ---------- abas ---------- */
   el.tabs.innerHTML = TYPES.map((t) => {
@@ -201,7 +213,7 @@
         <h4>${esc(it.name)}</h4>
         <p><b>Loja:</b> ${esc(it.store)}</p>
         <p><b>Preço:</b> ${BRL.format(it.price)}</p>
-        <p><b>Tipo:</b> ${it.type === "magnetico" ? "magnético" : "mecânico"}</p>
+        <p><b>Tipo:</b> ${kindLabel(it.type)}</p>
         <p><b>Marca:</b> ${esc(it.brand || it.store)}</p>
         <p><b>Avaliação:</b> ${it.rating ? "★ " + it.rating.toFixed(1) : "sem nota"}</p>
         ${it.discount ? `<p><b>Desconto:</b> -${it.discount}%</p>` : ""}
@@ -224,7 +236,7 @@
       <article class="card ${isFav ? "fav" : ""}">
         <div class="thumb">
           ${it.discount ? `<span class="badge">-${it.discount}%</span>` : ""}
-          <span class="kind ${it.type}">${it.type === "magnetico" ? "magnético" : "mecânico"}</span>
+          <span class="kind ${it.type}">${kindLabel(it.type)}</span>
           <button class="fav-btn ${isFav ? "active" : ""}" data-fav="${it._idx}" title="Favoritar">★</button>
           <button class="cmp-btn ${isCmp ? "active" : ""}" data-cmp="${it._idx}" title="Comparar">⇄</button>
           <img src="${img}" alt="${esc(it.name)}" loading="lazy" />
@@ -301,7 +313,7 @@
     el.resultline.textContent = `${list.length} ${list.length === 1 ? "modelo" : "modelos"} — ordenado por ${el.sort.options[el.sort.selectedIndex].text.toLowerCase()}`;
 
     el.stats.innerHTML = `
-      <div class="stat"><span>Modelos 60%</span><b>${all.length}</b></div>
+      <div class="stat"><span>Modelos</span><b>${all.length}</b></div>
       <div class="stat"><span>Lojas</span><b>${Object.keys(storeCount).length}</b></div>
       <div class="stat"><span>Menor preço</span><b>${BRL.format(min)}</b></div>
       <div class="stat"><span>Média</span><b>${BRL.format(avg)}</b></div>
@@ -311,12 +323,16 @@
   }
 
   const mag = items.filter((i) => i.type === "magnetico").length;
+  const mec = items.filter((i) => i.type === "mecanico").length;
+  const mou = items.filter((i) => i.type === "mouse").length;
+  const xb = items.filter((i) => i.type === "controle-xbox").length;
+  const ps = items.filter((i) => i.type === "controle-ps").length;
   if (data.updatedAt) {
-    el.updated.textContent = `Preços coletados em ${dateFmt.format(new Date(data.updatedAt))} · ${items.length} teclados 60% (${mag} magnéticos) em ${Object.keys(storeCount).length} lojas.`;
+    el.updated.textContent = `Preços coletados em ${dateFmt.format(new Date(data.updatedAt))} · ${items.length} produtos (${mag} magnéticos, ${mec} mecânicos, ${mou} mouse, ${xb} controles Xbox, ${ps} controles PS) em ${Object.keys(storeCount).length} lojas.`;
   }
   if (el.sourcenote) {
     el.sourcenote.textContent =
-      "KaBuM e Guerra Digital são lidos direto na loja. Magazine Luiza e Amazon entram pelas ofertas do Buscapé, Shopinfo e Preech direto. O botão abre o anúncio na loja.";
+      "KaBuM (teclados, mouse e controles), Guerra Digital, Magazine Luiza e Amazon (via Buscapé), Shopinfo e Preech. O botão abre o anúncio na loja.";
   }
 
   /* ---------- melhores ofertas por loja ---------- */

@@ -89,6 +89,8 @@ const KNOWN_BRANDS = [
   "Keychron", "Royal Kludge", "RK", "Glorious", "HyperX", "Corsair", "SteelSeries",
   "Wooting", "Lofree", "NuPhy", "Varmilo", "Leopold", "Filco", "HHKB", "Cooler Master",
   "Asus", "Roccat", "Trust", "Genesis", "Havit", "Kotion", "Evoluent",
+  "Microsoft", "Sony", "PowerA", "8BitDo", "PDP", "Thrustmaster", "Hori", "Nacon",
+  "Turtle Beach", "Scuf", "Victrix", "Gulikit", "GameSir", "Flydigi", "Mojo", "Razer",
 ];
 
 function extractBrand(name) {
@@ -112,19 +114,22 @@ const seen = new Set();
 
 function add(it) {
   if (!it.name || !it.price) return;
-  if (!IS_60.test(it.name)) return;
+  const explicitType = it.type;
+  const isKeyboard = !explicitType || explicitType === "magnetico" || explicitType === "mecanico";
+  // teclados precisam ser 60%; outros produtos não
+  if (isKeyboard && !IS_60.test(it.name)) return;
   const key = `${it.store}|${norm(it.name)}|${it.price}`;
   if (seen.has(key)) return;
   seen.add(key);
-  items.push({
-    type: IS_MAG.test(it.name) ? "magnetico" : "mecanico",
+  const computed = {
+    type: explicitType || (IS_MAG.test(it.name) ? "magnetico" : "mecanico"),
     brand: clean(it.brand) || extractBrand(it.name),
     rating: it.rating ?? null,
     reviews: it.reviews ?? 0,
-    discount: 0,
-    oldPrice: null,
-    ...it,
-  });
+    discount: it.discount ?? 0,
+    oldPrice: it.oldPrice ?? null,
+  };
+  items.push({ ...it, ...computed });
 }
 
 /* ------------------------------ KaBuM ------------------------------ */
@@ -170,6 +175,54 @@ async function kabum() {
       add(it);
     }
     console.log(`  KaBuM "${term}": ${list.length} produtos`);
+  }
+}
+
+/* ---------------------- KaBuM categorias (mouse, controles) ---------------------- */
+async function kabumCategory(path, type, maxPages = 2) {
+  for (let page = 1; page <= maxPages; page++) {
+    const url = `https://www.kabum.com.br/${path}?search-term=${encodeURIComponent(path.split("/").pop().replace(/^-/, ""))}&page_number=${page}`;
+    const pageHtml = await html(url);
+    if (!pageHtml) break;
+    const m = pageHtml.match(/<script id="__NEXT_DATA__" type="application\/json">([\s\S]*?)<\/script>/);
+    if (!m) break;
+    let data;
+    try {
+      const d = JSON.parse(m[1]);
+      const pp = d.props.pageProps;
+      data = typeof pp.data === "string" ? JSON.parse(pp.data) : pp.data;
+    } catch {
+      break;
+    }
+    const list = data?.catalogServer?.data ?? [];
+    if (!list.length) break;
+    const totalPages = data.catalogServer?.pagination?.total ?? page;
+    let added = 0;
+    for (const p of list) {
+      const price = num(p.priceWithDiscount ?? p.price);
+      if (!price) continue;
+      const oldPrice = num(p.oldPrice);
+      const it = {
+        key: `k${p.code}`,
+        name: clean(p.name),
+        price,
+        store: "KaBuM",
+        url: p.externalUrl || `https://www.kabum.com.br/produto/${p.code}`,
+        image: (p.image || "").replace(/^\/\//, "https://").replace(/^http:/, "https:"),
+        brand: typeof p.manufacturer === "string" ? p.manufacturer : "",
+        rating: p.averageRating ? Math.round(p.averageRating * 10) / 10 : null,
+        reviews: p.rating ?? 0,
+        type,
+      };
+      if (oldPrice && oldPrice > price) {
+        it.oldPrice = oldPrice;
+        it.discount = Math.round((1 - price / oldPrice) * 100);
+      }
+      add(it);
+      added++;
+    }
+    console.log(`  KaBuM ${path} p${page}: ${list.length} produtos (${added} adicionados)`);
+    if (page >= totalPages) break;
   }
 }
 
@@ -372,6 +425,9 @@ async function downloadImages() {
 /* ------------------------------- run -------------------------------- */
 console.log("coletando…");
 await kabum();
+await kabumCategory("perifericos/-mouse-gamer", "mouse", 2);
+await kabumCategory("gamer/xbox/controles-xbox", "controle-xbox", 1);
+await kabumCategory("gamer/playstation/controles-playstation", "controle-ps", 1);
 await guerra();
 await buscape();
 await shopinfo();
@@ -387,5 +443,9 @@ writeFileSync(join(ROOT, "version.json"), JSON.stringify({ updatedAt: payload.up
 const byStore = {};
 for (const i of items) byStore[i.store] = (byStore[i.store] || 0) + 1;
 const mag = items.filter((i) => i.type === "magnetico").length;
-console.log(`\nOK: ${items.length} teclados 60% (${mag} magnéticos, ${items.length - mag} mecânicos)`);
+const mec = items.filter((i) => i.type === "mecanico").length;
+const mou = items.filter((i) => i.type === "mouse").length;
+const xb = items.filter((i) => i.type === "controle-xbox").length;
+const ps = items.filter((i) => i.type === "controle-ps").length;
+console.log(`\nOK: ${items.length} produtos (${mag} magnéticos, ${mec} mecânicos, ${mou} mouse, ${xb} controles Xbox, ${ps} controles PlayStation)`);
 console.log("por loja:", byStore);
