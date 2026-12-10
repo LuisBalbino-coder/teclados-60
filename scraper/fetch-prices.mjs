@@ -15,20 +15,48 @@ const UA =
 const IS_60 = /\b60\s*%|\b60\s*por\s*cento|\b60\s*p\b/i;
 const IS_MAG = /magn[eé]tic|hall\s*effect|\bhe\b|switch magn|rapid trigger/i;
 
+async function fetchWithRetry(url, init = {}, tries = 3) {
+  let lastErr = null;
+  for (let i = 0; i < tries; i++) {
+    try {
+      const ctrl = new AbortController();
+      const t = setTimeout(() => ctrl.abort(), 30000);
+      const res = await fetch(url, { ...init, signal: ctrl.signal });
+      clearTimeout(t);
+      if (res.ok) return res;
+      if (res.status >= 500 || res.status === 429) {
+        lastErr = new Error(`HTTP ${res.status}`);
+        await new Promise((r) => setTimeout(r, 1500 * (i + 1)));
+        continue;
+      }
+      return res; // 4xx etc. - don't retry
+    } catch (e) {
+      lastErr = e;
+      await new Promise((r) => setTimeout(r, 1500 * (i + 1)));
+    }
+  }
+  throw lastErr || new Error("fetch failed");
+}
+
 async function html(url, extra = {}) {
-  const res = await fetch(url, {
-    headers: {
-      "User-Agent": UA,
-      Accept: "text/html,application/xhtml+xml",
-      "Accept-Language": "pt-BR,pt;q=0.9",
-      ...extra,
-    },
-  });
-  if (!res.ok) {
-    console.warn(`  ! ${url} -> HTTP ${res.status}`);
+  try {
+    const res = await fetchWithRetry(url, {
+      headers: {
+        "User-Agent": UA,
+        Accept: "text/html,application/xhtml+xml",
+        "Accept-Language": "pt-BR,pt;q=0.9",
+        ...extra,
+      },
+    });
+    if (!res.ok) {
+      console.warn(`  ! ${url} -> HTTP ${res.status}`);
+      return "";
+    }
+    return res.text();
+  } catch (e) {
+    console.warn(`  ! ${url} -> ${e.message}`);
     return "";
   }
-  return res.text();
 }
 
 const num = (v) => {
@@ -241,7 +269,7 @@ async function buscape() {
 async function shopinfo() {
   let page = 1;
   let total = 0;
-  while (true) {
+  while (page <= 20) {
     const url = `https://shopinfo.com.br/collections/teclados-gamer/products.json?limit=250&page=${page}`;
     const txt = await html(url);
     if (!txt) break;
@@ -280,7 +308,8 @@ async function shopinfo() {
 async function preech() {
   let page = 1;
   let total = 0;
-  while (true) {
+  const seenFirst = new Set();
+  while (page <= 50) {
     const txt = await html(`https://www.preech.com.br/teclados?page=${page}`);
     if (!txt) break;
     const m = txt.match(/"listProducts":(\[[\s\S]*?\])/);
@@ -292,6 +321,9 @@ async function preech() {
       break;
     }
     if (!list.length) break;
+    const firstId = list[0]?.idProduct;
+    if (firstId && seenFirst.has(firstId)) break;
+    if (firstId) seenFirst.add(firstId);
     for (const p of list) {
       const price = num(p.sellPrice || p.price);
       if (!price) continue;
@@ -325,7 +357,7 @@ async function downloadImages() {
       continue;
     }
     try {
-      const r = await fetch(it.image, { headers: { "User-Agent": UA, Referer: "https://www.google.com/" } });
+      const r = await fetchWithRetry(it.image, { headers: { "User-Agent": UA, Referer: "https://www.google.com/" } });
       if (!r.ok) throw new Error(`HTTP ${r.status}`);
       writeFileSync(file, Buffer.from(await r.arrayBuffer()));
       ok++;
@@ -350,6 +382,7 @@ await downloadImages();
 
 const payload = { updatedAt: new Date().toISOString(), items };
 writeFileSync(join(ROOT, "data.js"), `window.KEYBOARDS = ${JSON.stringify(payload, null, 1)};\n`);
+writeFileSync(join(ROOT, "version.json"), JSON.stringify({ updatedAt: payload.updatedAt, count: items.length }, null, 1));
 
 const byStore = {};
 for (const i of items) byStore[i.store] = (byStore[i.store] || 0) + 1;

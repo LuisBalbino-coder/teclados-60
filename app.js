@@ -42,6 +42,8 @@
     resultline: document.getElementById("resultline"),
     stats: document.getElementById("stats"),
     updated: document.getElementById("updated"),
+    updateStatus: document.getElementById("updateStatus"),
+    refreshPrices: document.getElementById("refreshPrices"),
     q: document.getElementById("q"),
     sort: document.getElementById("sort"),
     onlyDiscount: document.getElementById("onlyDiscount"),
@@ -351,4 +353,32 @@
   render();
   renderCompare();
   renderBestDeals();
+
+  /* ---------- atualização automática de preços ---------- */
+  const currentUpdated = data.updatedAt || null;
+  async function checkForUpdates(silent = true) {
+    if (el.updateStatus && !silent) el.updateStatus.textContent = "Verificando atualização…";
+    try {
+      const res = await fetch(`version.json?_=${Date.now()}`, { cache: "no-store" });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const v = await res.json();
+      if (v.updatedAt && v.updatedAt !== currentUpdated) {
+        if (el.updateStatus) el.updateStatus.textContent = "Nova versão disponível! Recarregando…";
+        // reload to pick up new data.js
+        location.reload();
+        return true;
+      }
+      const when = v.updatedAt ? dateFmt.format(new Date(v.updatedAt)) : "—";
+      if (el.updateStatus) el.updateStatus.textContent = `Preços em dia. Última atualização: ${when} (${v.count ?? items.length} modelos).`;
+      return false;
+    } catch (e) {
+      if (el.updateStatus) el.updateStatus.textContent = "Não foi possível verificar atualização (offline?).";
+      return false;
+    }
+  }
+
+  el.refreshPrices?.addEventListener("click", () => checkForUpdates(false));
+  // primeira verificação após 5s, depois a cada 30 min
+  setTimeout(() => checkForUpdates(true), 5000);
+  setInterval(() => checkForUpdates(true), 30 * 60 * 1000);
 })();

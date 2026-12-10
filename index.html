@@ -118,8 +118,13 @@
   <footer class="foot">
     <div class="wrap">
       <p id="updated"></p>
+      <p class="muted" id="updateStatus">Verificando atualizações…</p>
+      <div class="update-actions">
+        <button id="refreshPrices" type="button" class="clear-btn">Verificar atualização agora</button>
+        <span class="muted">Os preços são atualizados automaticamente 1x por dia (GitHub Actions).</span>
+      </div>
       <p class="muted">
-        Para atualizar os preços rode <code>bun scraper/fetch-prices.mjs</code> e recarregue a página.
+        Para atualizar manualmente: <code>bun scraper/fetch-prices.mjs</code> e recarregue a página.
       </p>
     </div>
   </footer>

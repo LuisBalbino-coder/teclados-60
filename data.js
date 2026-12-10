@@ -1,5 +1,5 @@
 window.KEYBOARDS = {
- "updatedAt": "2026-12-10T20:08:15.207Z",
+ "updatedAt": "2026-12-10T20:27:36.496Z",
  "items": [
   {
    "type": "mecanico",
@@ -437,14 +437,14 @@ window.KEYBOARDS = {
    "reviews": 0,
    "discount": 0,
    "oldPrice": null,
-   "key": "boffer1575175491",
+   "key": "boffer1575176113",
    "name": "Teclado Mecanico Gamer Pcyes Kuromori 60% Vulcan Tricolor",
    "price": 159.9,
    "store": "Magazine Luiza",
-   "url": "https://www.buscape.com.br/lead?oid=1575175491",
-   "image": "https://image.zst.com.br/F9A90B6AAD98CD01CAD046890DF77BBD_375_375.jpg",
+   "url": "https://www.buscape.com.br/lead?oid=1575176113",
+   "image": "https://image.zst.com.br/AD68DAEF984EE9EA311727F0D2B7258F_375_375.jpg",
    "offers": 0,
-   "localImage": "img/boffer1575175491.jpg"
+   "localImage": "img/boffer1575176113.jpg"
   },
   {
    "type": "mecanico",
@@ -475,22 +475,6 @@ window.KEYBOARDS = {
    "url": "https://www.kabum.com.br/produto/640248",
    "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/640248/xlarge/Teclado-Mec-nico-Gamer-PCyes-Kuromori-White-Ghost-Rainbow-Switch-Outemu-Blue-60-Abnt2-Branco-Cinza-E-Vermelho-Ptkmwg60bl_1791913125.jpg",
    "localImage": "img/k640248.jpg"
-  },
-  {
-   "type": "mecanico",
-   "brand": "Vinik",
-   "rating": null,
-   "reviews": 0,
-   "discount": 0,
-   "oldPrice": null,
-   "key": "boffer1568290596",
-   "name": "Teclado Mecânico 60% Vinik Anihi White - Switch Red - Led Rainbow",
-   "price": 161.41,
-   "store": "Magazine Luiza",
-   "url": "https://www.buscape.com.br/lead?oid=1568290596",
-   "image": "https://image.zst.com.br/C3F1E64E3AD3C1044BF79BEC5864B728_375_375.jpg",
-   "offers": 0,
-   "localImage": "img/boffer1568290596.jpg"
   },
   {
    "type": "mecanico",
@@ -895,22 +879,6 @@ window.KEYBOARDS = {
   },
   {
    "type": "mecanico",
-   "brand": "Pcyes",
-   "rating": null,
-   "reviews": 0,
-   "discount": 0,
-   "oldPrice": null,
-   "key": "boffer1521318937",
-   "name": "Teclado Mecânico 60% Pcyes Kuromori Black Vulcan Switch Red PTKM60RD",
-   "price": 208.91,
-   "store": "Magazine Luiza",
-   "url": "https://www.buscape.com.br/lead?oid=1521318937",
-   "image": "https://image.zst.com.br/C871BA2A0269DCABA95D39ECAAC6B4A6_375_375.jpg",
-   "offers": 0,
-   "localImage": "img/boffer1521318937.jpg"
-  },
-  {
-   "type": "mecanico",
    "brand": "",
    "rating": 4.4,
    "reviews": 5,
@@ -1278,30 +1246,14 @@ window.KEYBOARDS = {
    "reviews": 0,
    "discount": 0,
    "oldPrice": null,
-   "key": "boffer1537518598",
+   "key": "boffer1531859649",
    "name": "Teclado Mecânico Magnético Gamer Redragon Fizz RGB Preto 60% Polling Rate 8K Rapid Trigger Switch Linear K617RGB-M",
    "price": 269,
    "store": "Amazon",
-   "url": "https://www.buscape.com.br/lead?oid=1537518598",
-   "image": "https://image.zst.com.br/ECCCD8E1D75B4BDE06C19DB074AEA923_375_375.jpg",
+   "url": "https://www.buscape.com.br/lead?oid=1531859649",
+   "image": "https://image.zst.com.br/522A1965E536F5502FF142C3F762EF0F_375_375.jpg",
    "offers": 0,
-   "localImage": "img/boffer1537518598.jpg"
-  },
-  {
-   "type": "mecanico",
-   "brand": "Redragon",
-   "rating": null,
-   "reviews": 0,
-   "discount": 0,
-   "oldPrice": null,
-   "key": "boffer1500628680",
-   "name": "Teclado Mecânico 60% Redragon Draconic RGB Preto Switch Marrom K530RGB",
-   "price": 270.58,
-   "store": "Amazon",
-   "url": "https://www.buscape.com.br/lead?oid=1500628680",
-   "image": "https://image.zst.com.br/1A698A6989EBAA4511DD9023484718BF_375_375.jpg",
-   "offers": 0,
-   "localImage": "img/boffer1500628680.jpg"
+   "localImage": "img/boffer1531859649.jpg"
   },
   {
    "type": "mecanico",
@@ -1837,7 +1789,7 @@ window.KEYBOARDS = {
   },
   {
    "type": "mecanico",
-   "brand": "Outemu",
+   "brand": "Ziggy",
    "rating": null,
    "reviews": 0,
    "discount": 0,
@@ -2198,7 +2150,7 @@ window.KEYBOARDS = {
   },
   {
    "type": "magnetico",
-   "brand": "Hyekit",
+   "brand": "Hykekit",
    "rating": null,
    "reviews": 0,
    "discount": 0,
