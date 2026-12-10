@@ -179,6 +179,23 @@ async function kabum() {
 }
 
 /* ---------------------- KaBuM categorias (mouse, controles) ---------------------- */
+function isXboxOneSeries(name) {
+  const n = (name || "").toLowerCase();
+  if (!n.includes("xbox")) return false;
+  if (!/\b(series|one)\b/i.test(n)) return false;
+  // remove marcas genéricas que o usuário não quer na aba Xbox
+  if (/8bitdo|gamesir|thrustmaster|altomex|vinik/i.test(n)) return false;
+  return true;
+}
+
+function isPs4OrPs5(name) {
+  const n = (name || "").toLowerCase();
+  if (/ps3|ps2|ps1|\bpsp\b|ps\s*vita/i.test(n)) return false;
+  if (/ps4|ps5|dualsense|dualshock\s*4/i.test(n)) return true;
+  if (/playstation\s*4|playstation\s*5/i.test(n)) return true;
+  return false;
+}
+
 async function kabumCategory(path, type, maxPages = 2) {
   for (let page = 1; page <= maxPages; page++) {
     const url = `https://www.kabum.com.br/${path}?search-term=${encodeURIComponent(path.split("/").pop().replace(/^-/, ""))}&page_number=${page}`;
@@ -201,6 +218,8 @@ async function kabumCategory(path, type, maxPages = 2) {
     for (const p of list) {
       const price = num(p.priceWithDiscount ?? p.price);
       if (!price) continue;
+      if (type === "controle-xbox" && !isXboxOneSeries(p.name)) continue;
+      if (type === "controle-ps" && !isPs4OrPs5(p.name)) continue;
       const oldPrice = num(p.oldPrice);
       const it = {
         key: `k${p.code}`,

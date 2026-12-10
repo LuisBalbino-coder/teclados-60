@@ -1,5 +1,5 @@
 window.KEYBOARDS = {
- "updatedAt": "2026-12-10T21:24:33.178Z",
+ "updatedAt": "2026-12-10T21:31:18.611Z",
  "items": [
   {
    "key": "k1091506",
@@ -15,51 +15,6 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": "img/k1091506.jpg"
-  },
-  {
-   "key": "k1065942",
-   "name": "Controle Compativel Com XBOX Com Fio Usb, 14 Botões, Compatível Com XBOX 360 E PC",
-   "price": 59.42,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/1065942",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1065942/xlarge/Controle-Compativel-Com-XBOX-Com-Fio-Usb-14-Bot-es-Compat-vel-Com-XBOX-360-E-PC_1791886714.jpg",
-   "brand": "Controle",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k1065942.jpg"
-  },
-  {
-   "key": "k892407",
-   "name": "Controle Usb Com Fio Para XBOX 360 Computador Notebook - Preto",
-   "price": 69.99,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/892407",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/892407/xlarge/Controle-Usb-Com-Fio-Para-XBOX-360-Computador-Notebook-Preto_1770928882.jpg",
-   "brand": "Controle",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k892407.jpg"
-  },
-  {
-   "key": "k943579",
-   "name": "Controle Compativel Para XBOX 360 Com Fio Para Video Game E PC Tvs Samsung Cor Preto",
-   "price": 73.89,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/943579",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/943579/xlarge/Controle-Compativel-Para-XBOX-360-Com-Fio-Para-Video-Game-E-PC-Tvs-Samsung-Cor-Preto_1776373712.png",
-   "brand": "Controle",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k943579.jpg"
   },
   {
    "key": "boffer1581658516",
@@ -108,36 +63,6 @@ window.KEYBOARDS = {
    "localImage": "img/k943268.jpg"
   },
   {
-   "key": "k290945",
-   "name": "Controle Dualshock 3 Wireless Ps3 Sony Oficial - Preto",
-   "price": 85.97,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/290945",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/290945/xlarge/Controle-Dualshock-3-Wireless-Ps3-Sony-Oficial-Preto_1796746123.jpg",
-   "brand": "Sony",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-ps",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k290945.jpg"
-  },
-  {
-   "key": "k301922",
-   "name": "Controle Joystick Para Xbox 360 E Pc Com Fio Usb Vinik X360",
-   "price": 89.9,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/301922",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/301922/xlarge/Controle-Joystick-Para-Xbox-360-E-Pc-Com-Fio-Usb-Vinik-X360_1795816111.jpg",
-   "brand": "Vinik",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k301922.jpg"
-  },
-  {
    "key": "k1002509",
    "name": "Mouse Gamer Xtrike-me GM-314, RGB, Óptico, 7 Botões, Preto - GM-314 BK",
    "price": 89.99,
@@ -151,36 +76,6 @@ window.KEYBOARDS = {
    "oldPrice": 99.99,
    "discount": 10,
    "localImage": "img/k1002509.jpg"
-  },
-  {
-   "key": "k891011",
-   "name": "Controle Usb Com Fio Para XBOX 360 Computador Notebook - Preto",
-   "price": 89.99,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/891011",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/891011/xlarge/Controle-Usb-Com-Fio-Para-XBOX-360-Computador-Notebook-Preto_1770928882.jpg",
-   "brand": "Controle",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k891011.jpg"
-  },
-  {
-   "key": "k893202",
-   "name": "Controle Usb Com Fio Para XBOX 360 Computador Notebook Vermelho",
-   "price": 89.99,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/893202",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/893202/xlarge/Controle-Usb-Com-Fio-Para-XBOX-360-Computador-Notebook-Vermelho_1770928883.jpg",
-   "brand": "Controle",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k893202.jpg"
   },
   {
    "key": "k943266",
@@ -211,21 +106,6 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": "img/k1065936.jpg"
-  },
-  {
-   "key": "k931196",
-   "name": "Controle Com Fio Formato XBOX 360 Compatível PC / Ps3 / Android - Preto",
-   "price": 99.9,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/931196",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/931196/xlarge/Controle-Com-Fio-Formato-XBOX-360-Compat-vel-PC-Ps3-Android-Preto_1770928882.png",
-   "brand": "Controle",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k931196.jpg"
   },
   {
    "key": "k506054",
@@ -518,21 +398,6 @@ window.KEYBOARDS = {
    "localImage": "img/k997099.jpg"
   },
   {
-   "key": "k679367",
-   "name": "Controle Com Fio Para XBOX Clássico Preto",
-   "price": 139.9,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/679367",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/679367/xlarge/Controle-Com-Fio-Para-XBOX-Cl-ssico-Preto_1746790838.jpg",
-   "brand": "Controle",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k679367.jpg"
-  },
-  {
    "key": "k499328",
    "name": "Mouse Gamer Machenike M7 Pro, Com fio, 12800 DPI, 6 botões, Branco - JJ02GL006",
    "price": 139.99,
@@ -606,96 +471,6 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": "img/k819912.jpg"
-  },
-  {
-   "key": "k197402",
-   "name": "Controle Sem Fio Xbox 360 Feir Fr-303 Fat Slim Super Slim",
-   "price": 143.65,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/197402",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/197402/xlarge/Controle-Sem-Fio-Xbox-360-Feir-Fr-303-Fat-Slim-Super-Slim_1781880524.jpg",
-   "brand": "Controle",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k197402.jpg"
-  },
-  {
-   "key": "k1051571",
-   "name": "Controle X Box 360 Sem Fio Com Kit Carregador E Bateria",
-   "price": 143.65,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/1051571",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1051571/xlarge/Controle-X-Box-360-Sem-Fio-Com-Kit-Carregador-E-Bateria_1783419519.jpg",
-   "brand": "Controle",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k1051571.jpg"
-  },
-  {
-   "key": "k434350",
-   "name": "Controle Sem Fio Xbox 360, Altomex, Alcance Wireless 7 metros, Preto",
-   "price": 144.42,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/434350",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/434350/Controle-Sem-Fio-Xbox-360-Altomex-Alcance-Wireless-7-metros-Preto_1719255614_gg.jpg",
-   "brand": "Controle",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k434350.jpg"
-  },
-  {
-   "key": "k264673",
-   "name": "Controle Wireless Para Xbox 360 Sem Fio",
-   "price": 144.42,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/264673",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/264673/Controle-Wireless-Para-Xbox-360-Sem-Fio_1719248760_gg.jpg",
-   "brand": "Controle",
-   "rating": 1,
-   "reviews": 1,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k264673.jpg"
-  },
-  {
-   "key": "k264672",
-   "name": "Controle Sem Fio Xbox 360, Altomex - Preto",
-   "price": 144.42,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/264672",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/264672/Controle-Sem-Fio-Xbox-360-Altomex-Preto_1679591894_gg.jpg",
-   "brand": "Controle",
-   "rating": 5,
-   "reviews": 5,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k264672.jpg"
-  },
-  {
-   "key": "k264529",
-   "name": "Controle Sem Fio Xbox 360 Slim / Altomex Fat Joystick Wireless",
-   "price": 144.42,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/264529",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/264529/Controle-Sem-Fio-Xbox-360-Slim-Altomex-Fat-Joystick-Wireless_1667221091_gg.jpg",
-   "brand": "Controle",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k264529.jpg"
   },
   {
    "key": "k641560",
@@ -773,21 +548,6 @@ window.KEYBOARDS = {
    "localImage": "img/k1034899.jpg"
   },
   {
-   "key": "k624607",
-   "name": "Controle Usb Com Fio Compatível Com XBOX 360 Computador Notebook Preto",
-   "price": 149.9,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/624607",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/624607/xlarge/Controle-Usb-Com-Fio-Compat-vel-Com-XBOX-360-Computador-Notebook-Preto_1748266186.jpg",
-   "brand": "Controle",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k624607.jpg"
-  },
-  {
    "key": "p27080",
    "name": "Teclado Mecânico 60% Vinik Anihi White - Switch Red - Led Rainbow - Anihiwhrd",
    "price": 149.9,
@@ -850,21 +610,6 @@ window.KEYBOARDS = {
    "localImage": "img/k543181.jpg"
   },
   {
-   "key": "k434668",
-   "name": "Controle sem fio para xbox 360",
-   "price": 152.92,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/434668",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/434668/Controle-sem-fio-para-xbox-360_1719260931_gg.jpg",
-   "brand": "Controle",
-   "rating": 5,
-   "reviews": 5,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k434668.jpg"
-  },
-  {
    "key": "k994819",
    "name": "Controle Sem Fio Compatível Com Play4 Ps4 Playstation 4 / Slim / Pro / PC E Smart Tvs Samsung Azul Camuflado",
    "price": 153.99,
@@ -923,21 +668,6 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": "img/k1095260.jpg"
-  },
-  {
-   "key": "k264505",
-   "name": "Controle Joystick Wireless Sem Fio Para Xbox 360 Slim Altomex",
-   "price": 158.87,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/264505",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/264505/Controle-Joystick-Wireless-Sem-Fio-Para-Xbox-360-Slim-Altomex_1669293507_gg.jpg",
-   "brand": "Controle",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k264505.jpg"
   },
   {
    "key": "k375061",
@@ -1379,36 +1109,6 @@ window.KEYBOARDS = {
    "localImage": "img/k1059232.jpg"
   },
   {
-   "key": "k624602",
-   "name": "Controle Sem Fio XBOX 360 Para Computador Notebook Playstation 3 + Receiver Preto",
-   "price": 179.9,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/624602",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/624602/xlarge/Controle-Sem-Fio-XBOX-360-Para-Computador-Notebook-Playstation-3-Receiver-Preto_1767786513.jpg",
-   "brand": "Controle",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k624602.jpg"
-  },
-  {
-   "key": "k1046041",
-   "name": "Controle X Box 360 Sem Fio +bateria Recarregável Android PC 2.4 Hz",
-   "price": 179.9,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/1046041",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1046041/xlarge/Controle-X-Box-360-Sem-Fio-bateria-Recarreg-vel-Android-PC-2-4-Hz_1780433320.jpg",
-   "brand": "Controle",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k1046041.jpg"
-  },
-  {
    "key": "boffer1565700486",
    "name": "Teclado Gamer Mecanico 60% RGB T-WOLF T61",
    "price": 179.9,
@@ -1838,21 +1538,6 @@ window.KEYBOARDS = {
    "localImage": "img/k1021205.jpg"
   },
   {
-   "key": "k264689",
-   "name": "Controle Sem Fio Para Pc Com Adaptador, Compatível X Box One / S / X /, Altomex, Preto",
-   "price": 203.92,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/264689",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/264689/xlarge/Controle-Sem-Fio-Para-Pc-Com-Adaptador-Compat-vel-X-Box-One-S-X-Altomex-Preto_1764960821.jpg",
-   "brand": "Controle",
-   "rating": 4,
-   "reviews": 4,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k264689.jpg"
-  },
-  {
    "key": "k910207",
    "name": "Teclado Mecânico Gamer T-dagger Arena Pro, Rainbow, Wireless/bluetooth, Switch Brown, 60%, Abnt2, Branco, T-tgk321w Pro-br Pt",
    "price": 205.19,
@@ -1927,21 +1612,6 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": "img/boffer1530278051.jpg"
-  },
-  {
-   "key": "k407738",
-   "name": "Controler Altomex Gamepad Sem Fio, Com Adap De 2,4 GHz, Para X Box One / One S / One X / P3 Host / Win 7/8/10",
-   "price": 212.42,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/407738",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/407738/xlarge/Controler-Altomex-Gamepad-Sem-Fio-Com-Adap-De-2-4-GHz-Para-X-Box-One-One-S-One-X-P3-Host-Win-7-8-10_1761260033.jpg",
-   "brand": "Controler",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k407738.jpg"
   },
   {
    "key": "boffer1566893979",
@@ -2210,21 +1880,6 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": "img/s15843023225118.jpg"
-  },
-  {
-   "key": "k702371",
-   "name": "Controle Sem Fio Receptor Wireless Compativel Video Game XBOX 360",
-   "price": 246.99,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/702371",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/702371/xlarge/Controle-Sem-Fio-Receptor-Wireless-Compativel-Video-Game-XBOX-360_1751169887.jpg",
-   "brand": "Controle",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k702371.jpg"
   },
   {
    "key": "k904351",
@@ -2838,21 +2493,6 @@ window.KEYBOARDS = {
    "localImage": "img/boffer1562707653.jpg"
   },
   {
-   "key": "k439347",
-   "name": "Kit C/ 2 Controle X Box 360 Sem Fio Wireless",
-   "price": 309.9,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/439347",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/439347/Kit-C-2-Controle-X-Box-360-Sem-Fio-Wireless_1719257792_gg.jpg",
-   "brand": "Kit",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k439347.jpg"
-  },
-  {
    "key": "boffer1528302915",
    "name": "Teclado Mecanico 60% Pcyes Kuromori - Voyager Edition - Switch Blue -",
    "price": 311.88,
@@ -3065,36 +2705,6 @@ window.KEYBOARDS = {
    "oldPrice": 377.77,
    "discount": 10,
    "localImage": "img/k998705.jpg"
-  },
-  {
-   "key": "k1059478",
-   "name": "Controle Gamesir G7 He Com Fio Para XBOX Series X|s, XBOX One E PC - Hall Effect, Preto",
-   "price": 341.99,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/1059478",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1059478/xlarge/Controle-Gamesir-G7-He-Com-Fio-Para-XBOX-Series-X-s-XBOX-One-E-PC-Hall-Effect-Preto_1784658819.webp",
-   "brand": "GameSir",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k1059478.jpg"
-  },
-  {
-   "key": "k1059479",
-   "name": "Controle GameSir G7 HE com Fio para Xbox Series X|S, Xbox One e PC - Hall Effect, Branco",
-   "price": 341.99,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/1059479",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1059479/xlarge/Controle-GameSir-G7-HE-com-Fio-para-Xbox-Series-X-S-Xbox-One-e-PC-Hall-Effect-Branco_1784658818.webp",
-   "brand": "GameSir",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k1059479.jpg"
   },
   {
    "key": "boffer1500001852",
@@ -3373,36 +2983,6 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": "img/boffer1458257434.jpg"
-  },
-  {
-   "key": "k1088366",
-   "name": "Controle C/fio Gamesir - G7 Se Para XBOX E PC Cor Laranja",
-   "price": 379,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/1088366",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1088366/xlarge/Controle-C-fio-Gamesir-G7-Se-Para-XBOX-E-PC-Cor-Laranja_1794231212.png",
-   "brand": "GameSir",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k1088366.jpg"
-  },
-  {
-   "key": "k1088371",
-   "name": "Controle C/fio Gamesir - G7 Se Para XBOX E PC Cor Branco",
-   "price": 379,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/1088371",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1088371/xlarge/Controle-C-fio-Gamesir-G7-Se-Para-XBOX-E-PC-Cor-Branco_1794231215.png",
-   "brand": "GameSir",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k1088371.jpg"
   },
   {
    "key": "boffer1490224739",
@@ -3863,21 +3443,6 @@ window.KEYBOARDS = {
    "localImage": "img/k632651.jpg"
   },
   {
-   "key": "k1007060",
-   "name": "Controle Sem Fio XBOX Velocity Green, Ep2-40577, Microsoft",
-   "price": 449,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/1007060",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1007060/xlarge/Controle-Sem-Fio-XBOX-Velocity-Green-Ep2-40577-Microsoft_1774043016.jpg",
-   "brand": "Microsoft",
-   "rating": 5,
-   "reviews": 5,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k1007060.jpg"
-  },
-  {
    "key": "boffer1443673279",
    "name": "ATTACK SHARK X68 HE Teclado mecânico para jogos Rapid Trigger RGB 60% com fio TKL com atuação ajustável, interruptor magnético de efeito Hall, taxa de pesquisa de 8 KHz, montagem superior(Preto)",
    "price": 450,
@@ -3972,51 +3537,6 @@ window.KEYBOARDS = {
    "localImage": "img/k475807.jpg"
   },
   {
-   "key": "k995014",
-   "name": "Controle Gamer XBOX Carbon Black Ep2-29929",
-   "price": 465.9,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/995014",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/995014/xlarge/Controle-Gamer-XBOX-Carbon-Black-Ep2-29929_1770948812.jpg",
-   "brand": "Controle",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k995014.jpg"
-  },
-  {
-   "key": "k1008227",
-   "name": "Controle S/fio XBOX (ep2-40578) Pulse Red",
-   "price": 469,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/1008227",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1008227/xlarge/Controle-S-fio-XBOX-ep2-40578-Pulse-Red_1780420123.jpg",
-   "brand": "Controle",
-   "rating": 5,
-   "reviews": 5,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k1008227.jpg"
-  },
-  {
-   "key": "k135642",
-   "name": "Controle Sem Fio Microsoft Xbox, Branco - QAS-00007",
-   "price": 469.9,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/135642",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/135642/xlarge/Controle-Sem-Fio-Microsoft-Xbox-Branco-QAS-00007_1790965716.jpg",
-   "brand": "Microsoft",
-   "rating": 4.9,
-   "reviews": 5,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k135642.jpg"
-  },
-  {
    "key": "k651981",
    "name": "Teclado Mecânico Low Profile Redragon Horus Mini Preto 60% Switch Brown",
    "price": 475.9,
@@ -4046,21 +3566,6 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": "img/boffer1484118183.jpg"
-  },
-  {
-   "key": "k211845",
-   "name": "Controle Sem Fio Xbox, Cabo USB-C Para Xbox E PC, Preto - 1v8-00013",
-   "price": 479.9,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/211845",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/211845/xlarge/Controle-Sem-Fio-Xbox-Cabo-USB-C-Para-Xbox-E-PC-Preto-1v8-00013_1783965189.png",
-   "brand": "Controle",
-   "rating": 4.9,
-   "reviews": 5,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k211845.jpg"
   },
   {
    "key": "k998720",
@@ -4137,21 +3642,6 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": "img/k1029406.jpg"
-  },
-  {
-   "key": "k1083321",
-   "name": "Controle 8bitdo Ultimate 3-modos Para XBOX One XBOX Series PC Android E Ios",
-   "price": 499.9,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/1083321",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1083321/xlarge/Controle-8bitdo-Ultimate-3-modos-Para-XBOX-One-XBOX-Series-PC-Android-E-Ios_1792612718.jpg",
-   "brand": "8BitDo",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k1083321.jpg"
   },
   {
    "key": "k402696",
@@ -4291,21 +3781,6 @@ window.KEYBOARDS = {
    "localImage": "img/boffer1584140397.jpg"
   },
   {
-   "key": "k460677",
-   "name": "Controle Sem Fio Xbox Deep Pink, Qau-00082,Microsoft",
-   "price": 519.9,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/460677",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/460677/xlarge/Controle-Sem-Fio-Xbox-Deep-Pink-Qau-00082-Microsoft_1789407214.jpg",
-   "brand": "Microsoft",
-   "rating": 5,
-   "reviews": 5,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k460677.jpg"
-  },
-  {
    "key": "k1075658",
    "name": "Controle Joystick Sem Fio Microsoft XBOX Wireless Controller Series X|s Series X E S Electric Volt",
    "price": 519.9,
@@ -4396,21 +3871,6 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": "img/boffer1558060244.jpg"
-  },
-  {
-   "key": "k1008228",
-   "name": "Controle Sem Fio XBOX E Cabo Usb-c Para PC",
-   "price": 542.8,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/1008228",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1008228/xlarge/Controle-Sem-Fio-XBOX-E-Cabo-Usb-c-Para-PC_1796152116.jpg",
-   "brand": "Controle",
-   "rating": 5,
-   "reviews": 5,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k1008228.jpg"
   },
   {
    "key": "k1092428",
@@ -4593,21 +4053,6 @@ window.KEYBOARDS = {
    "localImage": "img/k319409.jpg"
   },
   {
-   "key": "k1052898",
-   "name": "Controle Joystick Sem Fio XBOX Deep Pink Rosa 1914",
-   "price": 559,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/1052898",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1052898/xlarge/Controle-Joystick-Sem-Fio-XBOX-Deep-Pink-Rosa-1914_1782410015.jpg",
-   "brand": "Controle",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k1052898.jpg"
-  },
-  {
    "key": "k581892",
    "name": "Controle Sony Dualsense Ps5, Sem Fio, Midnight Black",
    "price": 560.5,
@@ -4637,21 +4082,6 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": "img/boffer416846897.jpg"
-  },
-  {
-   "key": "k263576",
-   "name": "Controle Sem Fio, Xbox, Pulse Red - Qau-00066",
-   "price": 561.77,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/263576",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/263576/xlarge/Controle-Sem-Fio-Xbox-Pulse-Red-Qau-00066_1790963319.jpg",
-   "brand": "Controle",
-   "rating": 5,
-   "reviews": 5,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k263576.jpg"
   },
   {
    "key": "boffer1504079566",
@@ -4931,21 +4361,6 @@ window.KEYBOARDS = {
    "localImage": "img/k431059.jpg"
   },
   {
-   "key": "k1008230",
-   "name": "Controle S/fio XBOX (ep2-40579) Shock Blue",
-   "price": 639,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/1008230",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1008230/xlarge/Controle-S-fio-XBOX-ep2-40579-Shock-Blue_1796152113.webp",
-   "brand": "Controle",
-   "rating": 4,
-   "reviews": 4,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k1008230.jpg"
-  },
-  {
    "key": "boffer1396622641",
    "name": "Teclado Magnético Redragon Fidd, RGB, 60%, Preto e Branco | Switch Pink",
    "price": 647.52,
@@ -5149,51 +4564,6 @@ window.KEYBOARDS = {
    "localImage": "img/boffer1446066194.jpg"
   },
   {
-   "key": "k434315",
-   "name": "Controle Sem Fio Xbox Microsoft, Robot White",
-   "price": 699,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/434315",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/434315/xlarge/Controle-Sem-Fio-Xbox-Microsoft-Robot-White_1793821716.jpg",
-   "brand": "Microsoft",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k434315.jpg"
-  },
-  {
-   "key": "k1091896",
-   "name": "CONTROLE XBOX S/FIO BEACH VIBE",
-   "price": 699.9,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/1091896",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1091896/xlarge/CONTROLE-XBOX-S-FIO-BEACH-VIBE_1795788215.jpg",
-   "brand": "Controle",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k1091896.jpg"
-  },
-  {
-   "key": "k1089346",
-   "name": "CONTROLE XBOX S FIO REGEN Código 617885168710",
-   "price": 699.9,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/1089346",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1089346/xlarge/CONTROLE-XBOX-S-FIO-REGEN-C-digo-617885168710_1795788217.jpg",
-   "brand": "Controle",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k1089346.jpg"
-  },
-  {
    "key": "k998732",
    "name": "Mouse Gamer Sem Fio Attack Shark R5 Ultra, 42000 DPI, Fibra de Carbono, Switch Óptico, Tri-Mode Wireless Bluetooth USB-C, Preto - R5 ULTRA",
    "price": 699.99,
@@ -5284,21 +4654,6 @@ window.KEYBOARDS = {
    "oldPrice": 822.21,
    "discount": 10,
    "localImage": "img/k921145.jpg"
-  },
-  {
-   "key": "k951421",
-   "name": "Controle Sem Fio XBOX Ice Breaker Edição Especial Azul",
-   "price": 750.29,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/951421",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/951421/xlarge/Controle-Sem-Fio-XBOX-Ice-Breaker-Edi-o-Especial-Azul_1789144122.png",
-   "brand": "Controle",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k951421.jpg"
   },
   {
    "key": "k1072062",
@@ -5603,21 +4958,6 @@ window.KEYBOARDS = {
    "localImage": "img/k998454.jpg"
   },
   {
-   "key": "k713153",
-   "name": "Controle 8bitdo Arcade Stick - 2.4ghz, Bluetooth, Usb-c - Para XBOX PC - Joystick E Gamepad - Preto",
-   "price": 929.9,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/713153",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/713153/xlarge/Controle-8bitdo-Arcade-Stick-2-4ghz-Bluetooth-Usb-c-Para-XBOX-PC-Joystick-E-Gamepad-Preto_1780789417.jpg",
-   "brand": "8BitDo",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k713153.jpg"
-  },
-  {
    "key": "k677446",
    "name": "Mouse Gamer Sem Fio Logitech G Pro X Superlight 2 DEX, Lightspeed, 44.000 DPI, Design Assimétrico para Destros, Preto- 910-007356",
    "price": 999.99,
@@ -5783,21 +5123,6 @@ window.KEYBOARDS = {
    "localImage": "img/k495544.jpg"
   },
   {
-   "key": "k1052438",
-   "name": "Controle Sem Fio XBOX Edição Limitada Forza Horizon 6",
-   "price": 1234.05,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/1052438",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1052438/xlarge/Controle-Sem-Fio-XBOX-Edi-o-Limitada-Forza-Horizon-6_1796073528.jpg",
-   "brand": "Hori",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "oldPrice": 1299,
-   "discount": 5,
-   "localImage": "img/k1052438.jpg"
-  },
-  {
    "key": "k882804",
    "name": "Mouse Gamer Sem Fio Corsair SCIMITAR ELITE SE, RGB, 16 Botões, 33000DPI, Preto - CH-9314014-WW",
    "price": 1249.99,
@@ -5841,21 +5166,6 @@ window.KEYBOARDS = {
    "oldPrice": 1368.41,
    "discount": 5,
    "localImage": "img/k948297.jpg"
-  },
-  {
-   "key": "k150160",
-   "name": "Controle Thrustmaster E-SWAP X Pro Controller, PC, Xbox - 4460174",
-   "price": 1329.99,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/150160",
-   "image": "https://images.kabum.com.br/produtos/fotos/150160/controle-thrustmaster-e-swap-x-pro-controller-para-pc-xbox-4460174_1615899346_original.jpg",
-   "brand": "Thrustmaster",
-   "rating": 5,
-   "reviews": 5,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k150160.jpg"
   },
   {
    "key": "k459128",
@@ -5978,21 +5288,6 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": "img/boffer1374418544.jpg"
-  },
-  {
-   "key": "k878491",
-   "name": "Controle Sem Fio XBOX Doom: The Dark Ages Edição Limitada",
-   "price": 1670,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/878491",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/878491/xlarge/Controle-Sem-Fio-XBOX-Doom-The-Dark-Ages-Edi-o-Limitada_1748384980.jpg",
-   "brand": "RK",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-xbox",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k878491.jpg"
   },
   {
    "key": "k507595",
