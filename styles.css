@@ -168,10 +168,12 @@ h1 em {
   background: var(--sale); color: #fff;
 }
 .kind {
-  position: absolute; top: 10px; right: 10px;
+  position: absolute; top: 46px; right: 10px;
   font-size: 10px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase;
   padding: 5px 9px; border-radius: 8px;
 }
+.fav-btn, .cmp-btn { top: 10px; right: 10px; left: auto; }
+.cmp-btn { right: 44px; }
 .kind.magnetico { background: var(--mag-soft); color: #b7a5ff; }
 .kind.mecanico { background: var(--mec-soft); color: #5be3c1; }
 
@@ -225,6 +227,46 @@ h1 em {
 .store span { color: var(--muted); }
 .store:hover { border-color: var(--accent); background: var(--panel-2); }
 
+/* ---------- melhores ofertas ---------- */
+.bestdeals { margin: 32px 0 10px; border-top: 1px solid var(--line); padding-top: 20px; }
+.bestdeals h2 { font-size: 17px; margin: 0 0 12px; }
+.bestdeals-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+.bestdeal {
+  display: flex; gap: 10px; align-items: center;
+  background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+  padding: 10px; text-decoration: none; color: var(--text);
+  transition: .16s;
+}
+.bestdeal:hover { border-color: var(--accent); }
+.bestdeal img { width: 56px; height: 56px; object-fit: contain; background: #f4f6fb; border-radius: 8px; flex: none; }
+html[data-theme="light"] .bestdeal img { background: #f0f3fa; }
+.bestdeal div { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.bestdeal .shop { font-size: 10px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.bestdeal .price { font-size: 15px; font-weight: 800; }
+.bestdeal .name { font-size: 11px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* ---------- responsivo mobile ---------- */
+@media (max-width: 640px) {
+  .wrap { width: calc(100% - 24px); }
+  .top { padding: 24px 0 4px; }
+  h1 { font-size: 28px; }
+  .stats { gap: 6px; }
+  .stat { min-width: 90px; padding: 8px 10px; }
+  .stat b { font-size: 16px; }
+  .controls { gap: 8px; }
+  .search { flex: 1 1 100%; }
+  .select, .toggle { flex: 1 1 calc(50% - 6px); }
+  .price-range { gap: 6px; }
+  .price-range input { width: 70px; }
+  .grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 10px; }
+  .card .thumb { padding: 8px; }
+  .cta { font-size: 12px; padding: 9px 10px; }
+  .price { font-size: 18px; }
+  .bestdeals-grid { grid-template-columns: 1fr; }
+  .compare-grid { grid-template-columns: 1fr; }
+  .storelinks { grid-template-columns: 1fr; }
+}
+
 /* ---------- rodapé ---------- */
 .foot { margin-top: 40px; padding: 22px 0 40px; border-top: 1px solid var(--line); }
 .foot p { margin: 0 0 6px; font-size: 13px; color: var(--muted); }
@@ -233,3 +275,78 @@ code {
   font-family: ui-monospace, "JetBrains Mono", monospace; font-size: 12px;
   background: #182131; border: 1px solid var(--line); border-radius: 6px; padding: 2px 6px;
 }
+
+/* ---------- tema claro ---------- */
+html[data-theme="light"] {
+  --bg: #f4f6fb; --panel: #ffffff; --panel-2: #eef2fa; --line: #d8e0ee;
+  --text: #0f172a; --muted: #5b6b86; --accent: #3b6cff;
+}
+html[data-theme="light"] body {
+  background-image:
+    radial-gradient(900px 420px at 12% -8%, rgba(124, 92, 255, 0.10), transparent 70%),
+    radial-gradient(800px 380px at 92% -4%, rgba(25, 195, 156, 0.08), transparent 70%);
+}
+html[data-theme="light"] .thumb { background: #f0f3fa; }
+html[data-theme="light"] .thumb img { mix-blend-mode: normal; }
+html[data-theme="light"] .cta { background: #eef2fa; color: #1e2a44; border-color: #d8e0ee; }
+html[data-theme="light"] .cta:hover { background: var(--accent); color: #fff; }
+html[data-theme="light"] .shop { background: #eef2fa; color: #3a4762; border-color: #d8e0ee; }
+html[data-theme="light"] .tab .count { background: #e2e8f5; color: #5b6b86; }
+html[data-theme="light"] code { background: #eef2fa; border-color: #d8e0ee; }
+
+/* ---------- theme toggle ---------- */
+.theme-toggle {
+  margin-left: 12px; background: var(--panel); border: 1px solid var(--line);
+  border-radius: 10px; padding: 6px 10px; cursor: pointer; font-size: 16px;
+  color: var(--text);
+}
+
+/* ---------- price range ---------- */
+.price-range {
+  display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+  margin-bottom: 18px; font-size: 13px; color: var(--muted);
+}
+.price-range input {
+  width: 90px; background: var(--panel); color: var(--text);
+  border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; font: inherit; font-size: 13px;
+}
+.clear-btn {
+  background: var(--panel); color: var(--muted); border: 1px solid var(--line);
+  border-radius: 10px; padding: 8px 14px; cursor: pointer; font: inherit; font-size: 13px;
+}
+.clear-btn:hover { color: var(--text); border-color: #3a4762; }
+
+/* ---------- fav / cmp buttons ---------- */
+.fav-btn, .cmp-btn {
+  position: absolute; top: 10px; z-index: 2;
+  width: 28px; height: 28px; border-radius: 8px;
+  background: rgba(0,0,0,.35); color: #fff; border: 1px solid rgba(255,255,255,.2);
+  cursor: pointer; font-size: 14px; display: grid; place-items: center;
+  backdrop-filter: blur(4px);
+}
+.fav-btn { left: 10px; }
+.cmp-btn { left: 44px; }
+.fav-btn.active { background: #ffc75a; color: #1a1400; border-color: #ffc75a; }
+.cmp-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+.card.fav { border-color: #ffc75a; }
+
+/* ---------- switch tag ---------- */
+.switch-tag {
+  font-size: 11px; color: var(--muted);
+  background: #1c2740; border: 1px solid #2b3853;
+  padding: 2px 8px; border-radius: 6px; align-self: flex-start;
+}
+html[data-theme="light"] .switch-tag { background: #eef2fa; border-color: #d8e0ee; color: #5b6b86; }
+
+/* ---------- compare section ---------- */
+.compare { margin: 32px 0 10px; border-top: 1px solid var(--line); padding-top: 20px; }
+.compare h2 { font-size: 17px; margin: 0 0 12px; }
+.compare-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+.compare-card {
+  background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px;
+}
+.compare-card img { width: 100%; aspect-ratio: 1/1; object-fit: contain; background: #f4f6fb; border-radius: 8px; }
+html[data-theme="light"] .compare-card img { background: #f0f3fa; }
+.compare-card h4 { font-size: 13px; margin: 8px 0 6px; line-height: 1.4; }
+.compare-card p { margin: 2px 0; font-size: 12px; color: var(--muted); }
+.compare-card b { color: var(--text); }

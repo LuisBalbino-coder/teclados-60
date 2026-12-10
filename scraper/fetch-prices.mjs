@@ -12,7 +12,7 @@ mkdirSync(IMG_DIR, { recursive: true });
 const UA =
   "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
 
-const IS_60 = /(^|\D)60\s*%|60 por cento/i;
+const IS_60 = /\b60\s*%|\b60\s*por\s*cento|\b60\s*p\b/i;
 const IS_MAG = /magn[eé]tic|hall\s*effect|\bhe\b|switch magn|rapid trigger/i;
 
 async function html(url, extra = {}) {
@@ -53,6 +53,32 @@ const norm = (s) =>
     .replace(/[^a-z0-9]+/g, " ")
     .trim();
 
+const KNOWN_BRANDS = [
+  "Redragon", "Monsgeek", "Akko", "Pcyes", "Aula", "Attack Shark", "Epomaker",
+  "Camiysn", "Hykekit", "Hyekit", "Kalkan", "Rick", "Ziggy", "Outemu", "Ussixchare",
+  "Skyloong", "Neologic", "Force One", "Dareu", "Logitech", "Razer", "Veekos",
+  "Mechlands", "Iqunix", "Bright", "Wolf", "Vinik", "Elg", "Hyekit", "Ducky",
+  "Keychron", "Royal Kludge", "RK", "Glorious", "HyperX", "Corsair", "SteelSeries",
+  "Wooting", "Lofree", "NuPhy", "Varmilo", "Leopold", "Filco", "HHKB", "Cooler Master",
+  "Asus", "Roccat", "Trust", "Genesis", "Havit", "Kotion", "Evoluent",
+];
+
+function extractBrand(name) {
+  const lower = name.toLowerCase();
+  for (const b of KNOWN_BRANDS) {
+    if (lower.includes(b.toLowerCase())) return b;
+  }
+  const words = norm(name).split(" ").filter(Boolean);
+  const generic = new Set(["teclado", "teclados", "magnetico", "mecanico", "mecanicos", "gamer", "rgb", "60", "switch", "para", "com", "de", "usb", "preto", "branco", "cinza", "magnetic", "mecanico", "hall", "effect", "rapid", "trigger", "compacto", "led", "jogos"]);
+  for (const w of words) {
+    if (/\d/.test(w)) continue;
+    if (w.length < 3) continue;
+    if (generic.has(w)) continue;
+    return w.charAt(0).toUpperCase() + w.slice(1);
+  }
+  return "";
+}
+
 const items = [];
 const seen = new Set();
 
@@ -64,7 +90,7 @@ function add(it) {
   seen.add(key);
   items.push({
     type: IS_MAG.test(it.name) ? "magnetico" : "mecanico",
-    brand: clean(it.brand) || norm(it.name).split(" ")[0],
+    brand: clean(it.brand) || extractBrand(it.name),
     rating: it.rating ?? null,
     reviews: it.reviews ?? 0,
     discount: 0,
@@ -75,7 +101,14 @@ function add(it) {
 
 /* ------------------------------ KaBuM ------------------------------ */
 async function kabum() {
-  const searches = ["teclado magnetico 60", "teclado mecanico 60", "teclado mecanico 60 por cento"];
+  const searches = [
+    "teclado magnetico 60",
+    "teclado mecanico 60",
+    "teclado mecanico 60 por cento",
+    "teclado 60",
+    "teclado hall effect 60",
+    "teclado rapid trigger 60",
+  ];
   for (const term of searches) {
     const url = `https://www.kabum.com.br/busca/${term.replace(/\s+/g, "-")}`;
     const page = await html(url);
@@ -114,7 +147,7 @@ async function kabum() {
 
 /* -------------------------- Guerra Digital -------------------------- */
 async function guerra() {
-  for (const term of ["teclado magnetico 60", "teclado mecanico 60"]) {
+  for (const term of ["teclado magnetico 60", "teclado mecanico 60", "teclado 60", "teclado hall effect 60"]) {
     const page = await html(`https://www.guerradigital.com.br/search/?q=${encodeURIComponent(term)}`);
     if (!page) continue;
 
@@ -167,6 +200,8 @@ async function buscape() {
     "teclado mecanico 60",
     "teclado hall effect 60",
     "teclado magnetico 60 por cento",
+    "teclado 60",
+    "teclado rapid trigger 60",
   ];
   for (const term of terms) {
     let added = 0;
@@ -202,7 +237,83 @@ async function buscape() {
   }
 }
 
-/* ----------------------------- download ----------------------------- */
+/* ------------------------------ Shopinfo ---------------------------- */
+async function shopinfo() {
+  let page = 1;
+  let total = 0;
+  while (true) {
+    const url = `https://shopinfo.com.br/collections/teclados-gamer/products.json?limit=250&page=${page}`;
+    const txt = await html(url);
+    if (!txt) break;
+    let data;
+    try {
+      data = JSON.parse(txt);
+    } catch {
+      break;
+    }
+    const products = data.products || [];
+    if (!products.length) break;
+    for (const p of products) {
+      const v = p.variants?.[0];
+      const price = num(v?.price);
+      if (!price) continue;
+      const img = (p.images?.[0]?.src || "").replace(/^http:/, "https:");
+      add({
+        key: `s${p.id}`,
+        name: clean(p.title),
+        price,
+        store: "Shopinfo",
+        url: `https://shopinfo.com.br/products/${p.handle}`,
+        image: img,
+        brand: clean(p.vendor || ""),
+        offers: 0,
+      });
+      total++;
+    }
+    page++;
+    if (products.length < 250) break;
+  }
+  console.log(`  Shopinfo: ${total} produtos (filtrados 60% depois)`);
+}
+
+/* ------------------------------ Preech ------------------------------ */
+async function preech() {
+  let page = 1;
+  let total = 0;
+  while (true) {
+    const txt = await html(`https://www.preech.com.br/teclados?page=${page}`);
+    if (!txt) break;
+    const m = txt.match(/"listProducts":(\[[\s\S]*?\])/);
+    if (!m) break;
+    let list = [];
+    try {
+      list = JSON.parse(m[1]);
+    } catch {
+      break;
+    }
+    if (!list.length) break;
+    for (const p of list) {
+      const price = num(p.sellPrice || p.price);
+      if (!price) continue;
+      const img = (p.urlImage || "").replace(/^http:/, "https:");
+      add({
+        key: `p${p.idProduct}`,
+        name: clean(p.nameProduct),
+        price,
+        store: "Preech",
+        url: p.urlProduct,
+        image: img,
+        brand: clean(p.brand || ""),
+        offers: 0,
+      });
+      total++;
+    }
+    page++;
+  }
+  console.log(`  Preech: ${total} produtos (filtrados 60% depois)`);
+}
+
+
 async function downloadImages() {
   let ok = 0;
   for (const it of items) {
@@ -231,6 +342,8 @@ console.log("coletando…");
 await kabum();
 await guerra();
 await buscape();
+await shopinfo();
+await preech();
 
 items.sort((a, b) => a.price - b.price);
 await downloadImages();

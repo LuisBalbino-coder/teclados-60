@@ -13,6 +13,7 @@
       <div class="brandmark">
         <span class="dot"></span>
         <span>Radar 60%</span>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Alternar tema">🌙</button>
       </div>
       <h1>Teclados <em>60%</em> em promoção</h1>
       <p class="sub">
@@ -38,23 +39,54 @@
         </select>
       </label>
       <label class="select">
+        <span>Marca</span>
+        <select id="brand">
+          <option value="all">Todas as marcas</option>
+        </select>
+      </label>
+      <label class="select">
         <span>Ordenar</span>
         <select id="sort">
           <option value="price">Menor preço</option>
           <option value="discount">Maior desconto</option>
           <option value="rating">Melhor avaliado</option>
           <option value="name">Nome (A–Z)</option>
+          <option value="value">Melhor custo/benefício</option>
         </select>
       </label>
       <label class="toggle">
         <input type="checkbox" id="onlyDiscount" />
         <span>Só com desconto</span>
       </label>
+      <label class="toggle">
+        <input type="checkbox" id="onlyFavs" />
+        <span>Só favoritos</span>
+      </label>
+    </section>
+
+    <section class="price-range">
+      <span class="muted">Preço:</span>
+      <input id="minPrice" type="number" min="0" step="10" placeholder="mín" />
+      <span class="muted">até</span>
+      <input id="maxPrice" type="number" min="0" step="10" placeholder="máx" />
+      <button id="clearFilters" type="button" class="clear-btn">Limpar filtros</button>
+      <button id="shareFilters" type="button" class="clear-btn">Compartilhar</button>
     </section>
 
     <p class="resultline" id="resultline"></p>
     <div class="grid" id="grid"></div>
     <p class="empty" id="empty" hidden>Nenhum teclado encontrado com esses filtros.</p>
+
+    <section class="bestdeals" id="bestdeals">
+      <h2>Melhores ofertas por loja</h2>
+      <div class="bestdeals-grid" id="bestdealsGrid"></div>
+    </section>
+
+    <section class="compare" id="compare" hidden>
+      <h2>Comparar teclados</h2>
+      <div class="compare-grid" id="compareGrid"></div>
+      <button id="clearCompare" type="button" class="clear-btn">Limpar comparação</button>
+    </section>
 
     <section class="stores">
       <h2>Lojas monitoradas</h2>
