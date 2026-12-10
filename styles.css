@@ -93,6 +93,9 @@ h1 em {
 .tab[aria-selected="true"] .count { background: rgba(255,255,255,.18); color: #fff; }
 #tab-magnetico[aria-selected="true"] { background: linear-gradient(120deg, #6b4dff, #8f6dff); box-shadow: 0 10px 30px -12px rgba(124,92,255,.8); }
 #tab-mecanico[aria-selected="true"] { background: linear-gradient(120deg, #0f9f80, #22d3a8); box-shadow: 0 10px 30px -12px rgba(25,195,156,.8); }
+#tab-mouse[aria-selected="true"] { background: linear-gradient(120deg, #2563eb, #60a5fa); box-shadow: 0 10px 30px -12px rgba(59,130,246,.8); }
+#tab-controle-xbox[aria-selected="true"] { background: linear-gradient(120deg, #107c10, #38b000); box-shadow: 0 10px 30px -12px rgba(16,124,16,.8); }
+#tab-controle-ps[aria-selected="true"] { background: linear-gradient(120deg, #003791, #0070cc); box-shadow: 0 10px 30px -12px rgba(0,55,145,.8); }
 
 /* ---------- controles ---------- */
 .controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 16px; }
@@ -176,6 +179,9 @@ h1 em {
 .cmp-btn { right: 44px; }
 .kind.magnetico { background: var(--mag-soft); color: #b7a5ff; }
 .kind.mecanico { background: var(--mec-soft); color: #5be3c1; }
+.kind.mouse { background: rgba(59,130,246,.16); color: #93c5fd; }
+.kind.controle-xbox { background: rgba(16,124,16,.16); color: #86efac; }
+.kind.controle-ps { background: rgba(0,55,145,.2); color: #93c5fd; }
 
 .body { display: flex; flex-direction: column; gap: 8px; padding: 14px 15px 15px; flex: 1; }
 
