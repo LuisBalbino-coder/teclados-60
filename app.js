@@ -115,6 +115,10 @@
     return type || "";
   }
 
+  /* ---------- ler URL params (antes de renderizar abas) ---------- */
+  const _params = new URLSearchParams(location.search);
+  if (_params.get("type")) state.type = _params.get("type");
+
   /* ---------- abas ---------- */
   el.tabs.innerHTML = TYPES.map((t) => {
     const n = items.filter((i) => i.type === t.id).length;
@@ -127,6 +131,12 @@
     if (!btn) return;
     state.type = btn.dataset.type;
     el.tabs.querySelectorAll(".tab").forEach((b) => b.setAttribute("aria-selected", String(b === btn)));
+    // persiste a aba na URL para não perder ao recarregar (atualização automática)
+    try {
+      const u = new URL(location.href);
+      u.searchParams.set("type", state.type);
+      history.replaceState(null, "", u);
+    } catch {}
     render();
   });
 
