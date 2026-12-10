@@ -194,6 +194,31 @@ function isPs4OrPs5(name) {
   return false;
 }
 
+const XBOX_LICENSED = [
+  "microsoft", "powera", "pdp", "8bitdo", "gamesir", "thrustmaster", "hori",
+  "nacon", "scuf", "victrix", "gulikit", "flydigi", "razer", "turtle beach",
+  "turtlebeach", "logitech", "pxn", "moza",
+];
+const PS_LICENSED = [
+  "sony", "8bitdo", "gamesir", "thrustmaster", "hori", "nacon", "scuf", "victrix",
+  "razer", "logitech", "pxn", "moza", "powera", "pdp", "turtle beach", "turtlebeach",
+  "gulikit", "flydigi",
+];
+
+function isXboxLicensed(name, brand) {
+  if (!isXboxOneSeries(name)) return false;
+  const text = ((name || "") + " " + (brand || "")).toLowerCase();
+  if (/licenciad|licensed|oficial/i.test(text)) return true;
+  return XBOX_LICENSED.some((b) => text.includes(b));
+}
+
+function isPsLicensed(name, brand) {
+  if (!isPs4OrPs5(name)) return false;
+  const text = ((name || "") + " " + (brand || "")).toLowerCase();
+  if (/licenciad|licensed|oficial/i.test(text)) return true;
+  return PS_LICENSED.some((b) => text.includes(b));
+}
+
 async function kabumCategory(path, type, maxPages = 2) {
   for (let page = 1; page <= maxPages; page++) {
     const url = `https://www.kabum.com.br/${path}?search-term=${encodeURIComponent(path.split("/").pop().replace(/^-/, ""))}&page_number=${page}`;
@@ -216,8 +241,8 @@ async function kabumCategory(path, type, maxPages = 2) {
     for (const p of list) {
       const price = num(p.priceWithDiscount ?? p.price);
       if (!price) continue;
-      if (type === "controle-xbox" && !isXboxOneSeries(p.name)) continue;
-      if (type === "controle-ps" && !isPs4OrPs5(p.name)) continue;
+      if (type === "controle-xbox" && !isXboxLicensed(p.name, p.manufacturer)) continue;
+      if (type === "controle-ps" && !isPsLicensed(p.name, p.manufacturer)) continue;
       const oldPrice = num(p.oldPrice);
       const it = {
         key: `k${p.code}`,
@@ -304,6 +329,27 @@ async function buscape() {
     { term: "controle xbox one", type: "controle-xbox" },
     { term: "controle playstation 5", type: "controle-ps" },
     { term: "controle playstation 4", type: "controle-ps" },
+    { term: "controle powera xbox", type: "controle-xbox" },
+    { term: "controle pdp xbox", type: "controle-xbox" },
+    { term: "controle hori xbox", type: "controle-xbox" },
+    { term: "controle razer xbox", type: "controle-xbox" },
+    { term: "controle nacon xbox", type: "controle-xbox" },
+    { term: "controle scuf xbox", type: "controle-xbox" },
+    { term: "controle victrix xbox", type: "controle-xbox" },
+    { term: "controle gulikit xbox", type: "controle-xbox" },
+    { term: "controle flydigi xbox", type: "controle-xbox" },
+    { term: "controle turtle beach xbox", type: "controle-xbox" },
+    { term: "controle 8bitdo xbox", type: "controle-xbox" },
+    { term: "controle gamesir xbox", type: "controle-xbox" },
+    { term: "controle 8bitdo playstation", type: "controle-ps" },
+    { term: "controle gamesir playstation", type: "controle-ps" },
+    { term: "controle hori playstation", type: "controle-ps" },
+    { term: "controle nacon playstation", type: "controle-ps" },
+    { term: "controle scuf playstation", type: "controle-ps" },
+    { term: "controle victrix playstation", type: "controle-ps" },
+    { term: "controle razer playstation", type: "controle-ps" },
+    { term: "controle powera playstation", type: "controle-ps" },
+    { term: "controle pdp playstation", type: "controle-ps" },
     { term: "mouse gamer", type: "mouse" },
   ];
   for (const { term, type } of terms) {
@@ -325,8 +371,8 @@ async function buscape() {
         const price = num(h.price ?? h.bestOffer?.price);
         if (!store || !price) continue;
         if (/kabum/i.test(store)) continue; // já temos o preço direto da loja
-        if (type === "controle-xbox" && !isXboxOneSeries(name)) continue;
-        if (type === "controle-ps" && !isPs4OrPs5(name)) continue;
+        if (type === "controle-xbox" && !isXboxLicensed(name, "")) continue;
+        if (type === "controle-ps" && !isPsLicensed(name, "")) continue;
         add({
           key: `b${h.objectId || norm(name).replace(/\s/g, "").slice(0, 24)}`,
           name,
