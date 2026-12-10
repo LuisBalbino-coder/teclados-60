@@ -183,8 +183,6 @@ function isXboxOneSeries(name) {
   const n = (name || "").toLowerCase();
   if (!n.includes("xbox")) return false;
   if (!/\b(series|one)\b/i.test(n)) return false;
-  // remove marcas genéricas que o usuário não quer na aba Xbox
-  if (/8bitdo|gamesir|thrustmaster|altomex|vinik/i.test(n)) return false;
   return true;
 }
 
@@ -296,14 +294,19 @@ async function guerra() {
 /* ------------------------------ Buscapé ----------------------------- */
 async function buscape() {
   const terms = [
-    "teclado magnetico 60",
-    "teclado mecanico 60",
-    "teclado hall effect 60",
-    "teclado magnetico 60 por cento",
-    "teclado 60",
-    "teclado rapid trigger 60",
+    { term: "teclado magnetico 60", type: null },
+    { term: "teclado mecanico 60", type: null },
+    { term: "teclado hall effect 60", type: null },
+    { term: "teclado magnetico 60 por cento", type: null },
+    { term: "teclado 60", type: null },
+    { term: "teclado rapid trigger 60", type: null },
+    { term: "controle xbox series", type: "controle-xbox" },
+    { term: "controle xbox one", type: "controle-xbox" },
+    { term: "controle playstation 5", type: "controle-ps" },
+    { term: "controle playstation 4", type: "controle-ps" },
+    { term: "mouse gamer", type: "mouse" },
   ];
-  for (const term of terms) {
+  for (const { term, type } of terms) {
     let added = 0;
     for (const pageNo of [1, 2, 3]) {
       const page = await html(`https://www.buscape.com.br/search?q=${encodeURIComponent(term)}&page=${pageNo}`);
@@ -317,18 +320,22 @@ async function buscape() {
       }
       if (!hits.length) break;
       for (const h of hits) {
+        const name = clean(h.name);
         const store = clean(h.merchantName || h.bestOffer?.merchantName || "");
         const price = num(h.price ?? h.bestOffer?.price);
         if (!store || !price) continue;
         if (/kabum/i.test(store)) continue; // já temos o preço direto da loja
+        if (type === "controle-xbox" && !isXboxOneSeries(name)) continue;
+        if (type === "controle-ps" && !isPs4OrPs5(name)) continue;
         add({
-          key: `b${h.objectId || norm(h.name).replace(/\s/g, "").slice(0, 24)}`,
-          name: clean(h.name),
+          key: `b${h.objectId || norm(name).replace(/\s/g, "").slice(0, 24)}`,
+          name,
           price,
           store,
           url: h.url?.startsWith("http") ? h.url : `https://www.buscape.com.br${h.url || ""}`,
           image: (h.image || "").replace(/^http:/, "https:"),
           offers: h.storeCount || 0,
+          type: type || undefined,
         });
         added++;
       }
