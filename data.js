@@ -1,5 +1,5 @@
 window.KEYBOARDS = {
- "updatedAt": "2026-12-18T12:04:28.358Z",
+ "updatedAt": "2026-12-19T11:34:48.423Z",
  "items": [
   {
    "key": "k589135",
@@ -33,12 +33,12 @@ window.KEYBOARDS = {
    "localImage": "img/bproduct757895.jpg"
   },
   {
-   "key": "bproduct13816288",
-   "name": "Mouse Gamer 1200 Dpi Ergônomico - Knup",
-   "price": 29.75,
-   "store": "Magazine Luiza",
-   "url": "https://www.buscape.com.br/mouse/mouse-gamer-1200-dpi-ergonomico-knup",
-   "image": "https://image.zst.com.br/11FCE75F0B61F786896B6F553ACB3EDB_235_235.jpg",
+   "key": "bproduct10742925",
+   "name": "Mouse Gamer Hayom 7D MU2909 LED",
+   "price": 33.19,
+   "store": "Amazon",
+   "url": "https://www.buscape.com.br/mouse/mouse-gamer-hayom-7d-mu2909-led",
+   "image": "https://i.zst.com.br/thumbs/45/7/38/-22888289.jpg",
    "offers": 1,
    "type": "mouse",
    "brand": "Mouse",
@@ -46,23 +46,7 @@ window.KEYBOARDS = {
    "reviews": 0,
    "discount": 0,
    "oldPrice": null,
-   "localImage": "img/bproduct13816288.jpg"
-  },
-  {
-   "key": "bproduct12328584",
-   "name": "MOUSE GAMER RGB GT-M9 LEHMOX",
-   "price": 33.99,
-   "store": "Magazine Luiza",
-   "url": "https://www.buscape.com.br/mouse/mouse-gamer-rgb-gt-m9-lehmox",
-   "image": "https://image.zst.com.br/A1E6539F6F26146825CC22A112C8B029_235_235.jpg",
-   "offers": 1,
-   "type": "mouse",
-   "brand": "Mouse",
-   "rating": null,
-   "reviews": 0,
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/bproduct12328584.jpg"
+   "localImage": null
   },
   {
    "key": "bproduct12742135",
@@ -79,6 +63,22 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": "img/bproduct12742135.jpg"
+  },
+  {
+   "key": "bproduct12709746",
+   "name": "Mouse Gamer EVUS MO-09 Thundermaster",
+   "price": 36.85,
+   "store": "Amazon",
+   "url": "https://www.buscape.com.br/mouse/mouse-gamer-evus-mo-09-thundermaster",
+   "image": "https://image.zst.com.br/D0AD7A9F6F39916D5FDCE519946B70B6_235_235.jpg",
+   "offers": 4,
+   "type": "mouse",
+   "brand": "Mouse",
+   "rating": null,
+   "reviews": 0,
+   "discount": 0,
+   "oldPrice": null,
+   "localImage": "img/bproduct12709746.jpg"
   },
   {
    "key": "bproduct3434476",
@@ -111,38 +111,6 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": null
-  },
-  {
-   "key": "bproduct11609668",
-   "name": "Mouse Gamer Dragon War 2400Dp",
-   "price": 42.42,
-   "store": "Magazine Luiza",
-   "url": "https://www.buscape.com.br/mouse/mouse-gamer-dragon-war-2400dp",
-   "image": "https://image.zst.com.br/063BE5CF799C85D2B7877D7DA6845B2D_235_235.jpg",
-   "offers": 1,
-   "type": "mouse",
-   "brand": "Mouse",
-   "rating": null,
-   "reviews": 0,
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/bproduct11609668.jpg"
-  },
-  {
-   "key": "bproduct13795502",
-   "name": "Mouse Gamer RG-82 - War Shark",
-   "price": 44.91,
-   "store": "Magazine Luiza",
-   "url": "https://www.buscape.com.br/mouse/mouse-gamer-rg-82-war-shark",
-   "image": "https://image.zst.com.br/AFFE2D093F5452670BA252B03D5EDD38_235_235.jpg",
-   "offers": 1,
-   "type": "mouse",
-   "brand": "RK",
-   "rating": null,
-   "reviews": 0,
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/bproduct13795502.jpg"
   },
   {
    "key": "bproduct13779429",
@@ -193,22 +161,6 @@ window.KEYBOARDS = {
    "localImage": "img/bproduct13788367.jpg"
   },
   {
-   "key": "bproduct10804140",
-   "name": "Mouse Gamer Óptico USB M280 - HP",
-   "price": 59.9,
-   "store": "Amazon",
-   "url": "https://www.buscape.com.br/mouse/mouse-gamer-hp-m280-2400dpi-6-botoes-rgb-usb-chumbo",
-   "image": "https://image.zst.com.br/F7D1ACA7208C3699AD101440E41FCEAA_235_235.jpg",
-   "offers": 2,
-   "type": "mouse",
-   "brand": "Mouse",
-   "rating": null,
-   "reviews": 0,
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/bproduct10804140.jpg"
-  },
-  {
    "key": "bproduct13792394",
    "name": "Mouse Sem Fio Gamer Recarregavel Gamer Usb 2400 Dpi OptIco - Inland S",
    "price": 59.99,
@@ -241,6 +193,22 @@ window.KEYBOARDS = {
    "localImage": "img/bproduct11982067.jpg"
   },
   {
+   "key": "bproduct1205356",
+   "name": "Mouse Gamer Óptico USB MC101 - OEX",
+   "price": 62.9,
+   "store": "Amazon",
+   "url": "https://www.buscape.com.br/mouse/mouse-optico-gamer-usb-mc101-oex",
+   "image": "https://image.zst.com.br/A9496FE862FC5EB2888203C2AC0042D4_235_235.jpg",
+   "offers": 1,
+   "type": "mouse",
+   "brand": "Mouse",
+   "rating": null,
+   "reviews": 0,
+   "discount": 0,
+   "oldPrice": null,
+   "localImage": "img/bproduct1205356.jpg"
+  },
+  {
    "key": "bproduct7633701",
    "name": "Mouse Gamer Óptico USB Nothosaur - M606 - Redragon",
    "price": 65.1,
@@ -255,6 +223,22 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": "img/bproduct7633701.jpg"
+  },
+  {
+   "key": "bproduct12673267",
+   "name": "Mouse Gamer Warrior 3.200 Dpi - Preto",
+   "price": 66.41,
+   "store": "Magazine Luiza",
+   "url": "https://www.buscape.com.br/mouse/mouse-gamer-warrior-3-200-dpi-preto",
+   "image": "https://image.zst.com.br/2C7264F55868C95CDE9A699980C48C20_235_235.jpg",
+   "offers": 1,
+   "type": "mouse",
+   "brand": "Mouse",
+   "rating": null,
+   "reviews": 0,
+   "discount": 0,
+   "oldPrice": null,
+   "localImage": "img/bproduct12673267.jpg"
   },
   {
    "key": "bproduct12722224",
@@ -446,6 +430,22 @@ window.KEYBOARDS = {
    "localImage": "img/bproduct8073585.jpg"
   },
   {
+   "key": "bproduct5666508",
+   "name": "Mouse Gamer Óptico USB MO276 - Multilaser",
+   "price": 96.63,
+   "store": "Magazine Luiza",
+   "url": "https://www.buscape.com.br/mouse/mouse-optico-gamer-usb-mo276-multilaser",
+   "image": "https://image.zst.com.br/66E3786A3405416B769B16EEEF7789A6_235_235.jpg",
+   "offers": 1,
+   "type": "mouse",
+   "brand": "Mouse",
+   "rating": null,
+   "reviews": 0,
+   "discount": 0,
+   "oldPrice": null,
+   "localImage": "img/bproduct5666508.jpg"
+  },
+  {
    "key": "k1065936",
    "name": "Teclado Mecânico Gamer Rise Mode Nova 02, RGB, Usb, Switch Rise Core, 60%, Preto, Rm-tcm-nv02-b",
    "price": 98.49,
@@ -463,7 +463,7 @@ window.KEYBOARDS = {
   {
    "key": "k943268",
    "name": "Teclado Mecânico Gamer Vinik Anihi, 60%, Switch Blue, Rainbow, Abnt2, Preto, Anihibkbl",
-   "price": 99.08,
+   "price": 99.28,
    "store": "KaBuM",
    "url": "https://www.kabum.com.br/produto/943268",
    "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/943268/xlarge/Teclado-Mec-nico-Gamer-Vinik-Anihi-60-Switch-Blue-Rainbow-Abnt2-Preto-Anihibkbl_1795816723.jpg",
@@ -505,6 +505,37 @@ window.KEYBOARDS = {
    "discount": 15,
    "type": "mecanico",
    "localImage": "img/k506054.jpg"
+  },
+  {
+   "key": "bproduct13329872",
+   "name": "Mouse Gamer 7200Dpi Rgb Fortrek Crusader",
+   "price": 100.33,
+   "store": "Magazine Luiza",
+   "url": "https://www.buscape.com.br/mouse/mouse-gamer-7200dpi-rgb-fortrek-crusader",
+   "image": "https://image.zst.com.br/752551376C1BB2A7C69552CB2FA3D532_235_235.jpg",
+   "offers": 1,
+   "type": "mouse",
+   "brand": "Mouse",
+   "rating": null,
+   "reviews": 0,
+   "discount": 0,
+   "oldPrice": null,
+   "localImage": "img/bproduct13329872.jpg"
+  },
+  {
+   "key": "k1066961",
+   "name": "Teclado Mecânico Gamer Rise Mode Nova 01, RGB, Switch Rise Core, Mini 60% 63 Teclas , Usb-c, Abnt2, Preto E Branco, Rm-tcm-nv01-b",
+   "price": 100.65,
+   "store": "KaBuM",
+   "url": "https://www.kabum.com.br/produto/1066961",
+   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1066961/xlarge/Teclado-Mec-nico-Gamer-Rise-Mode-Nova-01-RGB-Switch-Rise-Core-Mini-60-63-Teclas-Usb-c-Abnt2-Preto-E-Branco-Rm-tcm-nv01-b_1797357818.jpg",
+   "brand": "Rise",
+   "rating": null,
+   "reviews": 0,
+   "type": "mecanico",
+   "discount": 0,
+   "oldPrice": null,
+   "localImage": "img/k1066961.jpg"
   },
   {
    "key": "bproduct7515087",
@@ -555,38 +586,6 @@ window.KEYBOARDS = {
    "localImage": "img/bproduct12751215.jpg"
   },
   {
-   "key": "s15843051340062",
-   "name": "Teclado Gamer Mecânico Neologic Precision Pro Dark, 60%, RGB, Hot Swap, 61 Teclas, Switch Blue, Cabo Tipo C, Preto, PROD",
-   "price": 108.99,
-   "store": "Shopinfo",
-   "url": "https://shopinfo.com.br/products/teclado-gamer-mecanico-neologic-precision-pro-dark-60-rgb-hot-swap-61-teclas-switch-blue-cabo-tipo-c-preto-prod",
-   "image": "https://cdn.shopify.com/s/files/1/0992/6098/9726/files/1_e750d657-e887-4325-9c33-e3b9234042e2.png?v=1785369373",
-   "brand": "Neologic",
-   "offers": 0,
-   "type": "mecanico",
-   "rating": null,
-   "reviews": 0,
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/s15843051340062.jpg"
-  },
-  {
-   "key": "s15869748707614",
-   "name": "Teclado Gamer Mecânico Neologic Precision Pro Dark, 60%, RGB, Hot Swap, 61 Teclas, Switch Red, Cabo Tipo C, PRODRK-RED",
-   "price": 108.99,
-   "store": "Shopinfo",
-   "url": "https://shopinfo.com.br/products/teclado-gamer-mecanico-neologic-precision-pro-dark-60-rgb-hot-swap-61-teclas-switch-red-cabo-tipo-c-prodrk-red",
-   "image": "https://cdn.shopify.com/s/files/1/0992/6098/9726/files/1_26468ced-996b-4c03-a8a3-f4dbc5b55e08.png?v=1787777797",
-   "brand": "Neologic",
-   "offers": 0,
-   "type": "mecanico",
-   "rating": null,
-   "reviews": 0,
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/s15869748707614.jpg"
-  },
-  {
    "key": "bproduct13942912",
    "name": "Teclado Fay - 60% - Rainbow Membrana - Evolut Gamer",
    "price": 109,
@@ -605,7 +604,7 @@ window.KEYBOARDS = {
   {
    "key": "k943267",
    "name": "Teclado Mecânico 60% Vinik Anihi White - Switch Blue - LED Rainbow - Anihiwhbl",
-   "price": 109.47,
+   "price": 109.78,
    "store": "KaBuM",
    "url": "https://www.kabum.com.br/produto/943267",
    "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/943267/xlarge/Teclado-Mec-nico-60-Vinik-Anihi-White-Switch-Blue-LED-Rainbow-Anihiwhbl_1795814015.jpg",
@@ -620,7 +619,7 @@ window.KEYBOARDS = {
   {
    "key": "k943269",
    "name": "Teclado Mecânico Gamer PCyes Kuromori Voyager Edition, Switch Outemu Red, 60%, Abnt2, Preto E Amarelo, Kmvy60rd",
-   "price": 113.26,
+   "price": 113.6,
    "store": "KaBuM",
    "url": "https://www.kabum.com.br/produto/943269",
    "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/943269/xlarge/Teclado-Mec-nico-Gamer-PCyes-Kuromori-Voyager-Edition-Switch-Outemu-Red-60-Abnt2-Preto-E-Amarelo-Kmvy60rd_1793104118.jpg",
@@ -633,24 +632,24 @@ window.KEYBOARDS = {
    "localImage": "img/k943269.jpg"
   },
   {
-   "key": "k1019558",
-   "name": "Teclado Mecânico Gamer RGB 60% Layout Abnt2 Compacto Com 68 Teclas Para PC E Notebook",
-   "price": 113.91,
+   "key": "k943265",
+   "name": "Teclado Mecânico Gamer PCyes Kuromori Voyager Edition, Switch Outemu Blue, 60%, Abnt2, Preto E Amarelo, Kmvy60bl",
+   "price": 113.61,
    "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/1019558",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1019558/xlarge/Teclado-Mec-nico-Gamer-RGB-60-Layout-Abnt2-Compacto-Com-68-Teclas-Para-PC-E-Notebook_1773691421.png",
-   "brand": "Layout",
-   "rating": 3,
-   "reviews": 3,
+   "url": "https://www.kabum.com.br/produto/943265",
+   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/943265/xlarge/Teclado-Mec-nico-Gamer-PCyes-Kuromori-Voyager-Edition-Switch-Outemu-Blue-60-Abnt2-Preto-E-Amarelo-Kmvy60bl_1793035124.jpg",
+   "brand": "Pcyes",
+   "rating": null,
+   "reviews": 0,
    "type": "mecanico",
    "discount": 0,
    "oldPrice": null,
-   "localImage": "img/k1019558.jpg"
+   "localImage": "img/k943265.jpg"
   },
   {
    "key": "k943264",
    "name": "Teclado Mecânico 60% Vinik Anihi White - Switch Red - LED Rainbow - Anihiwhrd",
-   "price": 116.09,
+   "price": 116.48,
    "store": "KaBuM",
    "url": "https://www.kabum.com.br/produto/943264",
    "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/943264/xlarge/Teclado-Mec-nico-60-Vinik-Anihi-White-Switch-Red-LED-Rainbow-Anihiwhrd_1795814015.jpg",
@@ -757,22 +756,6 @@ window.KEYBOARDS = {
    "localImage": "img/bproduct12718949.jpg"
   },
   {
-   "key": "bproduct12661300",
-   "name": "Mouse Gamer Pro Mouse Impecável",
-   "price": 128.99,
-   "store": "Magazine Luiza",
-   "url": "https://www.buscape.com.br/mouse/mouse-gamer-pro-mouse-impecavel",
-   "image": "https://image.zst.com.br/42008CD3609DD30C7996A626CEF3415B_235_235.jpg",
-   "offers": 2,
-   "type": "mouse",
-   "brand": "Mouse",
-   "rating": null,
-   "reviews": 0,
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/bproduct12661300.jpg"
-  },
-  {
    "key": "bproduct12631085",
    "name": "Mouse Gamer Pro Mouse Extraordinário",
    "price": 128.99,
@@ -787,6 +770,22 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": "img/bproduct12631085.jpg"
+  },
+  {
+   "key": "bproduct12661300",
+   "name": "Mouse Gamer Pro Mouse Impecável",
+   "price": 128.99,
+   "store": "Magazine Luiza",
+   "url": "https://www.buscape.com.br/mouse/mouse-gamer-pro-mouse-impecavel",
+   "image": "https://image.zst.com.br/42008CD3609DD30C7996A626CEF3415B_235_235.jpg",
+   "offers": 2,
+   "type": "mouse",
+   "brand": "Mouse",
+   "rating": null,
+   "reviews": 0,
+   "discount": 0,
+   "oldPrice": null,
+   "localImage": "img/bproduct12661300.jpg"
   },
   {
    "key": "bproduct12652637",
@@ -853,6 +852,22 @@ window.KEYBOARDS = {
    "localImage": "img/bproduct12661866.jpg"
   },
   {
+   "key": "bproduct12601009",
+   "name": "Mouse Gamer Pro Mouse Com Iluminação Em Led",
+   "price": 128.99,
+   "store": "Magazine Luiza",
+   "url": "https://www.buscape.com.br/mouse/mouse-gamer-pro-mouse-com-iluminacao-em-led",
+   "image": "https://i.zst.com.br/thumbs/45/24/17/-1318541613.jpg",
+   "offers": 2,
+   "type": "mouse",
+   "brand": "Mouse",
+   "rating": null,
+   "reviews": 0,
+   "discount": 0,
+   "oldPrice": null,
+   "localImage": "img/bproduct12601009.jpg"
+  },
+  {
    "key": "bproduct12736564",
    "name": "Mouse Gamer Pro Mouse Para Jogador De Frifree",
    "price": 128.99,
@@ -885,22 +900,6 @@ window.KEYBOARDS = {
    "localImage": "img/bproduct12587732.jpg"
   },
   {
-   "key": "bproduct12701662",
-   "name": "Mouse Gamer Pro movimentos rápidos e precisos",
-   "price": 128.99,
-   "store": "Magazine Luiza",
-   "url": "https://www.buscape.com.br/mouse/mouse-gamer-pro-movimentos-rapidos-e-precisos",
-   "image": "https://image.zst.com.br/C15FADAD2C2AF199ED6FE0A996496BBA_235_235.jpg",
-   "offers": 2,
-   "type": "mouse",
-   "brand": "Mouse",
-   "rating": null,
-   "reviews": 0,
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/bproduct12701662.jpg"
-  },
-  {
    "key": "bproduct12725804",
    "name": "Mouse Gamer Pro Mouse Gaming Para Jogos Com 7 Botões",
    "price": 128.99,
@@ -917,12 +916,12 @@ window.KEYBOARDS = {
    "localImage": "img/bproduct12725804.jpg"
   },
   {
-   "key": "bproduct12634148",
-   "name": "Mouse Gamer Pro Mouse Gaming 4 opções de resolução",
+   "key": "bproduct12701662",
+   "name": "Mouse Gamer Pro movimentos rápidos e precisos",
    "price": 128.99,
    "store": "Magazine Luiza",
-   "url": "https://www.buscape.com.br/mouse/mouse-gamer-pro-mouse-gaming-4-opcoes-de-resolucao",
-   "image": "https://i.zst.com.br/thumbs/51/indsp.gif",
+   "url": "https://www.buscape.com.br/mouse/mouse-gamer-pro-movimentos-rapidos-e-precisos",
+   "image": "https://image.zst.com.br/C15FADAD2C2AF199ED6FE0A996496BBA_235_235.jpg",
    "offers": 2,
    "type": "mouse",
    "brand": "Mouse",
@@ -930,7 +929,7 @@ window.KEYBOARDS = {
    "reviews": 0,
    "discount": 0,
    "oldPrice": null,
-   "localImage": "img/bproduct12634148.jpg"
+   "localImage": "img/bproduct12701662.jpg"
   },
   {
    "key": "bproduct12710306",
@@ -949,20 +948,20 @@ window.KEYBOARDS = {
    "localImage": "img/bproduct12710306.jpg"
   },
   {
-   "key": "bproduct12642124",
-   "name": "Mouse Gamer Bright Pro 465 Para Jogos",
+   "key": "bproduct12634148",
+   "name": "Mouse Gamer Pro Mouse Gaming 4 opções de resolução",
    "price": 128.99,
    "store": "Magazine Luiza",
-   "url": "https://www.buscape.com.br/mouse/mouse-gamer-bright-pro-465-para-jogos",
-   "image": "https://image.zst.com.br/8EA1C33048B0AE986E27D42C4D93D5D5_235_235.jpg",
+   "url": "https://www.buscape.com.br/mouse/mouse-gamer-pro-mouse-gaming-4-opcoes-de-resolucao",
+   "image": "https://i.zst.com.br/thumbs/51/indsp.gif",
    "offers": 2,
    "type": "mouse",
-   "brand": "Bright",
+   "brand": "Mouse",
    "rating": null,
    "reviews": 0,
    "discount": 0,
    "oldPrice": null,
-   "localImage": "img/bproduct12642124.jpg"
+   "localImage": "img/bproduct12634148.jpg"
   },
   {
    "key": "boffer819146992",
@@ -994,21 +993,6 @@ window.KEYBOARDS = {
    "oldPrice": 151.76,
    "discount": 12,
    "localImage": "img/k112947.jpg"
-  },
-  {
-   "key": "k641560",
-   "name": "Teclado Mecânico Gamer PCyes Kuromori White Ghost, Rainbow, Switch Outemu Red, 60%, Abnt2, Branco, Cinza E Vermelho, Ptkmwg60rd",
-   "price": 134.99,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/641560",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/641560/xlarge/Teclado-Mec-nico-Gamer-PCyes-Kuromori-White-Ghost-Rainbow-Switch-Outemu-Red-60-Abnt2-Branco-Cinza-E-Vermelho-Ptkmwg60rd_1793048013.jpg",
-   "brand": "Pcyes",
-   "rating": 4,
-   "reviews": 4,
-   "type": "mecanico",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k641560.jpg"
   },
   {
    "key": "k819912",
@@ -1131,22 +1115,6 @@ window.KEYBOARDS = {
    "localImage": "img/k1034898.jpg"
   },
   {
-   "key": "bproduct13993402",
-   "name": "Mouse Gamer Óptico STREAM FLKM002 - ELG",
-   "price": 149.04,
-   "store": "Webcontinental",
-   "url": "https://www.buscape.com.br/mouse/mouse-gamer-optico-stream-flkm002-elg",
-   "image": "https://image.zst.com.br/A3DC389A4617F47DACD8F7D313672782_235_235.jpg",
-   "offers": 1,
-   "type": "mouse",
-   "brand": "Elg",
-   "rating": null,
-   "reviews": 0,
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/bproduct13993402.jpg"
-  },
-  {
    "key": "p27080",
    "name": "Teclado Mecânico 60% Vinik Anihi White - Switch Red - Led Rainbow - Anihiwhrd",
    "price": 149.9,
@@ -1192,6 +1160,21 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": "img/k617168.jpg"
+  },
+  {
+   "key": "k543181",
+   "name": "Teclado Mecânico Gamer Pcyes Kuromori, RGB, Switch Outemu Blue, layout 60%, ABNT2 - Ptkm60bl",
+   "price": 152.63,
+   "store": "KaBuM",
+   "url": "https://www.kabum.com.br/produto/543181",
+   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/543181/xlarge/Teclado-Mec-nico-Gamer-Pcyes-Kuromori-RGB-Switch-Outemu-Blue-layout-60-ABNT2-Ptkm60bl_1793103243.jpg",
+   "brand": "Pcyes",
+   "rating": 4.3,
+   "reviews": 5,
+   "type": "mecanico",
+   "discount": 0,
+   "oldPrice": null,
+   "localImage": "img/k543181.jpg"
   },
   {
    "key": "bproduct13993296",
@@ -1348,7 +1331,7 @@ window.KEYBOARDS = {
   {
    "key": "k640248",
    "name": "Teclado Mecânico Gamer PCyes Kuromori White Ghost, Rainbow, Switch Outemu Blue, 60%, Abnt2, Branco, Cinza E Vermelho, Ptkmwg60bl",
-   "price": 160.04,
+   "price": 160.92,
    "store": "KaBuM",
    "url": "https://www.kabum.com.br/produto/640248",
    "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/640248/xlarge/Teclado-Mec-nico-Gamer-PCyes-Kuromori-White-Ghost-Rainbow-Switch-Outemu-Blue-60-Abnt2-Branco-Cinza-E-Vermelho-Ptkmwg60bl_1791913125.jpg",
@@ -1420,21 +1403,6 @@ window.KEYBOARDS = {
    "oldPrice": 199.99,
    "discount": 15,
    "localImage": "img/k112948.jpg"
-  },
-  {
-   "key": "k883179",
-   "name": "Mouse Gamer Sem Fio Attack Shark X11, 22000 Dpi, 59g, Tri-mode Com Dock Magnético, RGB, Branco",
-   "price": 172.79,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/883179",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/883179/xlarge/Mouse-Gamer-Sem-Fio-Attack-Shark-X11-22000-Dpi-59g-Tri-mode-Com-Dock-Magn-tico-RGB-Branco_1770926713.png",
-   "brand": "Attack Shark",
-   "rating": 4.8,
-   "reviews": 5,
-   "type": "mouse",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k883179.jpg"
   },
   {
    "key": "k1028924",
@@ -1656,21 +1624,6 @@ window.KEYBOARDS = {
    "localImage": "img/bproduct13227674.jpg"
   },
   {
-   "key": "k885967",
-   "name": "Teclado mecânico gamer Havit KB903l - Tamanho 60% Usb C Switch vermelho e branco Idioma inglês EUA",
-   "price": 186.15,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/885967",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/885967/xlarge/Teclado-mec-nico-gamer-Havit-KB903l-Tamanho-60-Usb-C-Switch-vermelho-e-branco-Idioma-ingl-s-EUA_1789143822.jpg",
-   "brand": "Havit",
-   "rating": null,
-   "reviews": 0,
-   "type": "mecanico",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k885967.jpg"
-  },
-  {
    "key": "p27078",
    "name": "Teclado Mecânico 60% Vinik Anihi Black - Switch Blue - Led Rainbow - Anihibkbl",
    "price": 189.9,
@@ -1735,7 +1688,7 @@ window.KEYBOARDS = {
   {
    "key": "k1028925",
    "name": "Teclado Mecânico 60% PCyes Shiyan Black Vulcan RGB - Switch Red - Tpshbvrd",
-   "price": 191.22,
+   "price": 192.45,
    "store": "KaBuM",
    "url": "https://www.kabum.com.br/produto/1028925",
    "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1028925/xlarge/Teclado-Mec-nico-60-PCyes-Shiyan-Black-Vulcan-RGB-Switch-Red-Tpshbvrd_1789238624.jpg",
@@ -2008,6 +1961,38 @@ window.KEYBOARDS = {
    "localImage": "img/bproduct4544284.jpg"
   },
   {
+   "key": "boffer1584014971",
+   "name": "Teclado Mecânico Gamer T61 Compacto 60% - Rick Imports",
+   "price": 215.14,
+   "store": "Magazine Luiza",
+   "url": "https://www.buscape.com.br/lead?oid=1584014971",
+   "image": "https://image.zst.com.br/A9328C97E16CEA10E301800539876B66_375_375.jpg",
+   "offers": 0,
+   "type": "mecanico",
+   "brand": "Rick",
+   "rating": null,
+   "reviews": 0,
+   "discount": 0,
+   "oldPrice": null,
+   "localImage": "img/boffer1584014971.jpg"
+  },
+  {
+   "key": "boffer1584056748",
+   "name": "Teclado Mecânico Gamer T61 60% Compacto - Rick Imports",
+   "price": 215.26,
+   "store": "Magazine Luiza",
+   "url": "https://www.buscape.com.br/lead?oid=1584056748",
+   "image": "https://i.zst.com.br/thumbs/51/indsp.gif",
+   "offers": 0,
+   "type": "mecanico",
+   "brand": "Rick",
+   "rating": null,
+   "reviews": 0,
+   "discount": 0,
+   "oldPrice": null,
+   "localImage": "img/boffer1584056748.jpg"
+  },
+  {
    "key": "bproduct13936550",
    "name": "Teclado Gamer Redragon Lakshmi, Switch Brown, Layout 60%, ABNT2, Pret",
    "price": 216.45,
@@ -2053,22 +2038,6 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": "img/boffer1566893979.jpg"
-  },
-  {
-   "key": "bproduct313140",
-   "name": "Controle Dualshock 4 PS4 sem Fio - Sony",
-   "price": 219.14,
-   "store": "Amazon",
-   "url": "https://www.buscape.com.br/controle-joystick/controle-playstation-4-dual-shock-4-sony",
-   "image": "https://image.zst.com.br/542F55BE4E16BEF9711B655FAD189D89_235_235.jpg",
-   "offers": 3,
-   "type": "controle-ps",
-   "brand": "Sony",
-   "rating": null,
-   "reviews": 0,
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/bproduct313140.jpg"
   },
   {
    "key": "k998700",
@@ -2149,22 +2118,6 @@ window.KEYBOARDS = {
    "localImage": "img/k645700.jpg"
   },
   {
-   "key": "boffer1530278051",
-   "name": "Monsgeek Teclado Mecânico Gamer Magnético Fun60 Pro 60% USB 8K Polling Rate Switch Glare Linear ARGB Compatível c/ PC e Console SP Preto - AKKO01-00005-BLK",
-   "price": 229,
-   "store": "Amazon",
-   "url": "https://www.buscape.com.br/lead?oid=1530278051",
-   "image": "https://image.zst.com.br/1CA79CA0D6471E998D9FFD5DE427A669_375_375.jpg",
-   "offers": 0,
-   "type": "magnetico",
-   "brand": "Monsgeek",
-   "rating": null,
-   "reviews": 0,
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/boffer1530278051.jpg"
-  },
-  {
    "key": "p27788",
    "name": "Teclado Mecânico 60% Pcyes Shiyan Black Vulcan Rgb - Switch Red - Tpshbvrd",
    "price": 229.9,
@@ -2195,6 +2148,22 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": "img/p27786.jpg"
+  },
+  {
+   "key": "boffer1530278051",
+   "name": "Monsgeek Teclado Mecânico Gamer Magnético Fun60 Pro 60% USB 8K Polling Rate Switch Glare Linear ARGB Compatível c/ PC e Console SP Preto - AKKO01-00005-BLK",
+   "price": 235,
+   "store": "Amazon",
+   "url": "https://www.buscape.com.br/lead?oid=1530278051",
+   "image": "https://image.zst.com.br/1CA79CA0D6471E998D9FFD5DE427A669_375_375.jpg",
+   "offers": 0,
+   "type": "magnetico",
+   "brand": "Monsgeek",
+   "rating": null,
+   "reviews": 0,
+   "discount": 0,
+   "oldPrice": null,
+   "localImage": "img/boffer1530278051.jpg"
   },
   {
    "key": "boffer1483262999",
@@ -2261,20 +2230,20 @@ window.KEYBOARDS = {
    "localImage": "img/boffer1584037577.jpg"
   },
   {
-   "key": "s15843055272222",
-   "name": "Teclado Gamer Skyloong GK61 QMKVIA 60%, RGB, USB, Hot Swap, Switch Ktt Brown, Preto",
-   "price": 239.9,
-   "store": "Shopinfo",
-   "url": "https://shopinfo.com.br/products/teclado-gamer-skyloong-gk61-qmkvia-60-rgb-usb-hot-swap-switch-ktt-brown-preto",
-   "image": "https://cdn.shopify.com/s/files/1/0992/6098/9726/files/1_1b39c086-7238-4773-89aa-a4e608d15047.png?v=1785369693",
-   "brand": "Skyloong",
+   "key": "boffer1584041239",
+   "name": "Teclado Mecânico Gamer T61 60% Compacto - Rick Imports",
+   "price": 239.18,
+   "store": "Magazine Luiza",
+   "url": "https://www.buscape.com.br/lead?oid=1584041239",
+   "image": "https://i.zst.com.br/thumbs/51/indsp.gif",
    "offers": 0,
    "type": "mecanico",
+   "brand": "Rick",
    "rating": null,
    "reviews": 0,
    "discount": 0,
    "oldPrice": null,
-   "localImage": "img/s15843055272222.jpg"
+   "localImage": "img/boffer1584041239.jpg"
   },
   {
    "key": "p27784",
@@ -2338,22 +2307,6 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": "img/k1049888.jpg"
-  },
-  {
-   "key": "s15843023225118",
-   "name": "Teclado Force One Atlas 60% Switchs Huano Red RGB - FR.TC.A6.01",
-   "price": 244.33,
-   "store": "Shopinfo",
-   "url": "https://shopinfo.com.br/products/teclado-force-one-atlas-60-switchs-huano-red-rgb-fr-tc-a6-01",
-   "image": "https://cdn.shopify.com/s/files/1/0992/6098/9726/files/1_8898865c-99fc-412b-aa59-936ac676dbcc.png?v=1785361835",
-   "brand": "Force One",
-   "offers": 0,
-   "type": "mecanico",
-   "rating": null,
-   "reviews": 0,
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/s15843023225118.jpg"
   },
   {
    "key": "k904351",
@@ -2477,6 +2430,22 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": "img/boffer1500626641.jpg"
+  },
+  {
+   "key": "bproduct313140",
+   "name": "Controle Dualshock 4 PS4 sem Fio - Sony",
+   "price": 254.13,
+   "store": "Amazon",
+   "url": "https://www.buscape.com.br/controle-joystick/controle-playstation-4-dual-shock-4-sony",
+   "image": "https://image.zst.com.br/542F55BE4E16BEF9711B655FAD189D89_235_235.jpg",
+   "offers": 3,
+   "type": "controle-ps",
+   "brand": "Sony",
+   "rating": null,
+   "reviews": 0,
+   "discount": 0,
+   "oldPrice": null,
+   "localImage": "img/bproduct313140.jpg"
   },
   {
    "key": "boffer1338753435",
@@ -2607,6 +2576,21 @@ window.KEYBOARDS = {
    "localImage": "img/boffer1572206194.jpg"
   },
   {
+   "key": "k527613",
+   "name": "Mouse Gamer Redragon Cobra Pro, RGB, 16000 DPI, 8 Botões, Wireless, Preto - M711-PRO",
+   "price": 279.99,
+   "store": "KaBuM",
+   "url": "https://www.kabum.com.br/produto/527613",
+   "image": "https://images.kabum.com.br/produtos/fotos/527613/mouse-gamer-redragon-cobra-pro-rgb-16000-dpi-8-botoes-usb-2-4g-preto-m711-pro_1710349861_original.jpg",
+   "brand": "Redragon",
+   "rating": 4.7,
+   "reviews": 5,
+   "type": "mouse",
+   "discount": 0,
+   "oldPrice": null,
+   "localImage": "img/k527613.jpg"
+  },
+  {
    "key": "boffer1578109733",
    "name": "Teclado Gamer Magnético Fizz 60% Preto RGB ABNT2 Switch AmberMag Linea",
    "price": 285.8,
@@ -2621,22 +2605,6 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": "img/boffer1578109733.jpg"
-  },
-  {
-   "key": "bproduct13792196",
-   "name": "Mouse gamer Razer Cobra, cabo Speedflex, preto",
-   "price": 289.09,
-   "store": "Amazon",
-   "url": "https://www.buscape.com.br/mouse/mouse-gamer-razer-cobra-cabo-speedflex-preto",
-   "image": "https://image.zst.com.br/0C32E4078FA7D33DC19E41DFDB3F74D5_235_235.jpg",
-   "offers": 2,
-   "type": "mouse",
-   "brand": "Razer",
-   "rating": null,
-   "reviews": 0,
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/bproduct13792196.jpg"
   },
   {
    "key": "boffer1578601145",
@@ -2669,6 +2637,22 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": "img/bproduct12608953.jpg"
+  },
+  {
+   "key": "bproduct13792196",
+   "name": "Mouse gamer Razer Cobra, cabo Speedflex, preto",
+   "price": 296.89,
+   "store": "Amazon",
+   "url": "https://www.buscape.com.br/mouse/mouse-gamer-razer-cobra-cabo-speedflex-preto",
+   "image": "https://image.zst.com.br/0C32E4078FA7D33DC19E41DFDB3F74D5_235_235.jpg",
+   "offers": 2,
+   "type": "mouse",
+   "brand": "Razer",
+   "rating": null,
+   "reviews": 0,
+   "discount": 0,
+   "oldPrice": null,
+   "localImage": "img/bproduct13792196.jpg"
   },
   {
    "key": "k174167",
@@ -2746,6 +2730,21 @@ window.KEYBOARDS = {
    "localImage": "img/k904402.jpg"
   },
   {
+   "key": "k676711",
+   "name": "Teclado Mecânico Gamer GXTrust Gaming 867 Acira Mini, RGB, 60%, USB-A e USB-C, Preto - 24882",
+   "price": 299.99,
+   "store": "KaBuM",
+   "url": "https://www.kabum.com.br/produto/676711",
+   "image": "https://images.kabum.com.br/produtos/fotos/676711/teclado-mecanico-gamer-trust-gaming-gxt-867-acira-mini-rgb-60-usb-a-e-usb-c-preto-24882_1760009422_original.jpg",
+   "brand": "Trust",
+   "rating": null,
+   "reviews": 0,
+   "type": "mecanico",
+   "discount": 0,
+   "oldPrice": null,
+   "localImage": "img/k676711.jpg"
+  },
+  {
    "key": "k987426",
    "name": "Teclado Mecânico Gamer Husky Pier, 60%, RGB, Switch Gateron EF Brown, ABNT2, Hot-Swap, ABS Double Injection, Preto - HTG220PTMA",
    "price": 299.99,
@@ -2774,21 +2773,6 @@ window.KEYBOARDS = {
    "discount": 10,
    "type": "mecanico",
    "localImage": "img/k987425.jpg"
-  },
-  {
-   "key": "k676711",
-   "name": "Teclado Mecânico Gamer GXTrust Gaming 867 Acira Mini, RGB, 60%, USB-A e USB-C, Preto - 24882",
-   "price": 299.99,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/676711",
-   "image": "https://images.kabum.com.br/produtos/fotos/676711/teclado-mecanico-gamer-trust-gaming-gxt-867-acira-mini-rgb-60-usb-a-e-usb-c-preto-24882_1760009422_original.jpg",
-   "brand": "Trust",
-   "rating": null,
-   "reviews": 0,
-   "type": "mecanico",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k676711.jpg"
   },
   {
    "key": "k904345",
@@ -2866,21 +2850,6 @@ window.KEYBOARDS = {
    "localImage": "img/k1021207.jpg"
   },
   {
-   "key": "k752836",
-   "name": "Mouse Gamer Rise Mode Laser Pro Black RGB, 16000 DPI, 10 Botões, Preto - RM-MG-LP-B",
-   "price": 299.99,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/752836",
-   "image": "https://images.kabum.com.br/produtos/fotos/752836/mouse-gamer-rise-mode-laser-pro-black-rgb-16000-dpi-10-botoes-preto-rm-mg-lp-b_1773140431_original.jpg",
-   "brand": "Mouse",
-   "rating": 4.7,
-   "reviews": 5,
-   "type": "mouse",
-   "oldPrice": 333.32,
-   "discount": 10,
-   "localImage": "img/k752836.jpg"
-  },
-  {
    "key": "k949779",
    "name": "Mouse Gamer Sem Fio AJAZZ AJ139 V2, 12.000 DPI, Base de Carregamento RGB, 3 Modos, Preto - AJAZZ-MOUSE-AJ139-V2-MC-BK",
    "price": 299.99,
@@ -2894,6 +2863,21 @@ window.KEYBOARDS = {
    "oldPrice": 333.32,
    "discount": 10,
    "localImage": "img/k949779.jpg"
+  },
+  {
+   "key": "k752836",
+   "name": "Mouse Gamer Rise Mode Laser Pro Black RGB, 16000 DPI, 10 Botões, Preto - RM-MG-LP-B",
+   "price": 299.99,
+   "store": "KaBuM",
+   "url": "https://www.kabum.com.br/produto/752836",
+   "image": "https://images.kabum.com.br/produtos/fotos/752836/mouse-gamer-rise-mode-laser-pro-black-rgb-16000-dpi-10-botoes-preto-rm-mg-lp-b_1773140431_original.jpg",
+   "brand": "Mouse",
+   "rating": 4.7,
+   "reviews": 5,
+   "type": "mouse",
+   "oldPrice": 333.32,
+   "discount": 10,
+   "localImage": "img/k752836.jpg"
   },
   {
    "key": "k949780",
@@ -2911,21 +2895,6 @@ window.KEYBOARDS = {
    "localImage": "img/k949780.jpg"
   },
   {
-   "key": "k752837",
-   "name": "Mouse Gamer Rise Mode Laser Pro White RGB, 16000 DPI, 10 Botões, Branco - RM-MG-LP-W",
-   "price": 299.99,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/752837",
-   "image": "https://images.kabum.com.br/produtos/fotos/752837/mouse-gamer-rise-mode-laser-pro-white-rgb-16000-dpi-10-botoes-branco-rm-mg-lp-w_1773153152_original.jpg",
-   "brand": "Mouse",
-   "rating": 5,
-   "reviews": 5,
-   "type": "mouse",
-   "oldPrice": 333.32,
-   "discount": 10,
-   "localImage": "img/k752837.jpg"
-  },
-  {
    "key": "k998714",
    "name": "Mouse Gamer Sem Fio Attack Shark X8SE, 25000 DPI, Switch Huano, Tri-Mode Wireless Bluetooth USB-C, Preto - X8SE",
    "price": 299.99,
@@ -2939,6 +2908,21 @@ window.KEYBOARDS = {
    "oldPrice": 333.32,
    "discount": 10,
    "localImage": "img/k998714.jpg"
+  },
+  {
+   "key": "k752837",
+   "name": "Mouse Gamer Rise Mode Laser Pro White RGB, 16000 DPI, 10 Botões, Branco - RM-MG-LP-W",
+   "price": 299.99,
+   "store": "KaBuM",
+   "url": "https://www.kabum.com.br/produto/752837",
+   "image": "https://images.kabum.com.br/produtos/fotos/752837/mouse-gamer-rise-mode-laser-pro-white-rgb-16000-dpi-10-botoes-branco-rm-mg-lp-w_1773153152_original.jpg",
+   "brand": "Mouse",
+   "rating": 5,
+   "reviews": 5,
+   "type": "mouse",
+   "oldPrice": 333.32,
+   "discount": 10,
+   "localImage": "img/k752837.jpg"
   },
   {
    "key": "k998701",
@@ -3016,21 +3000,6 @@ window.KEYBOARDS = {
    "localImage": "img/k998731.jpg"
   },
   {
-   "key": "k998702",
-   "name": "Mouse Gamer Sem Fio Attack Shark V3, 25000 DPI, Tri-Mode Wireless Bluetooth USB-C, Branco - V3",
-   "price": 299.99,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/998702",
-   "image": "https://images.kabum.com.br/produtos/fotos/998702/mouse-gamer-sem-fio-attack-shark-v3-white_1781009780_original.jpg",
-   "brand": "Attack Shark",
-   "rating": null,
-   "reviews": 0,
-   "type": "mouse",
-   "oldPrice": 333.32,
-   "discount": 10,
-   "localImage": "img/k998702.jpg"
-  },
-  {
    "key": "k590436",
    "name": "Mouse Gamer Sem Fio Redragon King Pro, 26000 DPI, 7 Botões, Wireless, Bluetooth, Preto - M916-PRO-1K",
    "price": 300,
@@ -3076,38 +3045,6 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": "img/bproduct2838298.jpg"
-  },
-  {
-   "key": "s15843055042846",
-   "name": "Teclado Gamer Skyloong GK61 QMKVIA 60%, RGB, USB, Hot Swap, Switch Ktt Red, Preto",
-   "price": 302.12,
-   "store": "Shopinfo",
-   "url": "https://shopinfo.com.br/products/teclado-gamer-skyloong-gk61-qmkvia-60-rgb-usb-hot-swap-switch-ktt-red-preto",
-   "image": "https://cdn.shopify.com/s/files/1/0992/6098/9726/files/1_821dcfbd-337c-4726-9152-24fdbd852827.png?v=1785369676",
-   "brand": "Skyloong",
-   "offers": 0,
-   "type": "mecanico",
-   "rating": null,
-   "reviews": 0,
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/s15843055042846.jpg"
-  },
-  {
-   "key": "boffer1527659838",
-   "name": "Teclado Mecanico 60% Pcyes Kuromori - Voyager Edition - Switch Red - K",
-   "price": 306.68,
-   "store": "Magazine Luiza",
-   "url": "https://www.buscape.com.br/lead?oid=1527659838",
-   "image": "https://image.zst.com.br/2FB84A38442351C3FFDADA29D9F2FEE1_375_375.jpg",
-   "offers": 0,
-   "type": "mecanico",
-   "brand": "Pcyes",
-   "rating": null,
-   "reviews": 0,
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/boffer1527659838.jpg"
   },
   {
    "key": "k372360",
@@ -3156,6 +3093,22 @@ window.KEYBOARDS = {
    "localImage": "img/k894581.jpg"
   },
   {
+   "key": "bproduct13813254",
+   "name": "Mouse Gamer T-Dagger T-TGM301 Lieuntenant",
+   "price": 329.22,
+   "store": "Magazine Luiza",
+   "url": "https://www.buscape.com.br/mouse/mouse-gamer-t-dagger-t-tgm301-lieuntenant",
+   "image": "https://image.zst.com.br/D310B39AE9F8FC2CC38CEC13C2BDB1AE_235_235.jpg",
+   "offers": 1,
+   "type": "mouse",
+   "brand": "Mouse",
+   "rating": null,
+   "reviews": 0,
+   "discount": 0,
+   "oldPrice": null,
+   "localImage": "img/bproduct13813254.jpg"
+  },
+  {
    "key": "k506182",
    "name": "Mouse Gamer Razer Deathadder Essential, LED Verde, 6400 DPI, 5 Botões, Preto - RZ0103850100R3M1",
    "price": 329.99,
@@ -3181,8 +3134,8 @@ window.KEYBOARDS = {
    "rating": 4.9,
    "reviews": 5,
    "type": "mouse",
-   "oldPrice": 347.36,
-   "discount": 5,
+   "discount": 0,
+   "oldPrice": null,
    "localImage": "img/k921180.jpg"
   },
   {
@@ -3382,12 +3335,12 @@ window.KEYBOARDS = {
    "localImage": "img/k476541.jpg"
   },
   {
-   "key": "boffer1582982545",
+   "key": "boffer1582949107",
    "name": "Teclado Magnético Gamer Attack Shark X60 HE, 60%, Rapid Trigger, 8000H",
    "price": 349.99,
    "store": "Magazine Luiza",
-   "url": "https://www.buscape.com.br/lead?oid=1582982545",
-   "image": "https://image.zst.com.br/F4686476B1AA4E548FD6EE9B4F6D442F_375_375.jpg",
+   "url": "https://www.buscape.com.br/lead?oid=1582949107",
+   "image": "https://image.zst.com.br/E82986FF20A0828469067296EDD3CEFF_375_375.jpg",
    "offers": 0,
    "type": "magnetico",
    "brand": "Attack Shark",
@@ -3395,7 +3348,7 @@ window.KEYBOARDS = {
    "reviews": 0,
    "discount": 0,
    "oldPrice": null,
-   "localImage": "img/boffer1582982545.jpg"
+   "localImage": "img/boffer1582949107.jpg"
   },
   {
    "key": "boffer1578030071",
@@ -3446,22 +3399,6 @@ window.KEYBOARDS = {
    "localImage": "img/boffer1458422192.jpg"
   },
   {
-   "key": "s15843055108382",
-   "name": "Teclado Gamer Skyloong GK61 QMKVIA 60%, RGB, USB, Hot Swap, Switch KTT Silver, Preto",
-   "price": 355.44,
-   "store": "Shopinfo",
-   "url": "https://shopinfo.com.br/products/teclado-gamer-skyloong-gk61-qmkvia-60-rgb-usb-hot-swap-switch-ktt-silver-preto",
-   "image": "https://cdn.shopify.com/s/files/1/0992/6098/9726/files/1_48591e24-8c72-4aba-9de9-f6208657957b.png?v=1785369679",
-   "brand": "Skyloong",
-   "offers": 0,
-   "type": "mecanico",
-   "rating": null,
-   "reviews": 0,
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/s15843055108382.jpg"
-  },
-  {
    "key": "k904358",
    "name": "Mouse Gamer sem Fio Attack Shark X3 Tri-Mode, 26.000 DPI, Sensor Óptico PAW3395, 6 Botões Programáveis - Preto",
    "price": 359.99,
@@ -3505,6 +3442,21 @@ window.KEYBOARDS = {
    "oldPrice": 399.99,
    "discount": 10,
    "localImage": "img/k904360.jpg"
+  },
+  {
+   "key": "k904361",
+   "name": "Mouse Gamer sem Fio Attack Shark X3 Tri-Mode, 26.000 DPI, Sensor Óptico PAW3395, 6 Botões Programáveis - Lilás",
+   "price": 359.99,
+   "store": "KaBuM",
+   "url": "https://www.kabum.com.br/produto/904361",
+   "image": "https://images.kabum.com.br/produtos/fotos/904361/mouse-gamer-sem-fio-attack-shark-x3-tri-mode-26-000-dpi-sensor-optico-paw3395-6-botoes-programaveis-laranja_1767985723_original.jpg",
+   "brand": "Attack Shark",
+   "rating": 5,
+   "reviews": 5,
+   "type": "mouse",
+   "oldPrice": 399.99,
+   "discount": 10,
+   "localImage": "img/k904361.jpg"
   },
   {
    "key": "k904362",
@@ -3648,6 +3600,36 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": "img/bproduct13779111.jpg"
+  },
+  {
+   "key": "k1008207",
+   "name": "Controle Sony Dualsense Playstation 5, Sem Fio, Galactic Purple - Ps5",
+   "price": 367.08,
+   "store": "KaBuM",
+   "url": "https://www.kabum.com.br/produto/1008207",
+   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1008207/xlarge/Controle-Sony-Dualsense-Playstation-5-Sem-Fio-Galactic-Purple-Ps5_1796761111.jpg",
+   "brand": "Sony",
+   "rating": null,
+   "reviews": 0,
+   "type": "controle-ps",
+   "discount": 0,
+   "oldPrice": null,
+   "localImage": "img/k1008207.jpg"
+  },
+  {
+   "key": "k1008208",
+   "name": "Controle Sem Fio Dualsense Ps5 Cosmic Red Sony",
+   "price": 367.08,
+   "store": "KaBuM",
+   "url": "https://www.kabum.com.br/produto/1008208",
+   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1008208/xlarge/Controle-Sem-Fio-Dualsense-Ps5-Cosmic-Red-Sony_1793821719.jpg",
+   "brand": "Sony",
+   "rating": null,
+   "reviews": 0,
+   "type": "controle-ps",
+   "discount": 0,
+   "oldPrice": null,
+   "localImage": "img/k1008208.jpg"
   },
   {
    "key": "k98244",
@@ -3805,20 +3787,20 @@ window.KEYBOARDS = {
    "localImage": "img/boffer1578130020.jpg"
   },
   {
-   "key": "boffer1577807164",
-   "name": "Teclado Redragon Fizz 60% Magnetic+ Switch AmberMag com Alça",
-   "price": 386.14,
-   "store": "Magazine Luiza",
-   "url": "https://www.buscape.com.br/lead?oid=1577807164",
-   "image": "https://image.zst.com.br/EEC22CB022EB8F2F384C85B467FA50CD_375_375.jpg",
-   "offers": 0,
-   "type": "magnetico",
-   "brand": "Redragon",
+   "key": "bproduct5670062",
+   "name": "Controle Dualsense PS5 sem Fio - Sony",
+   "price": 387.03,
+   "store": "Americanas",
+   "url": "https://www.buscape.com.br/controle-joystick/controle-ps5-sem-fio-dualsense-sony",
+   "image": "https://image.zst.com.br/5E0CB3B2E1E276DB4AD7F39A888F70C4_235_235.jpg",
+   "offers": 5,
+   "type": "controle-ps",
+   "brand": "Sony",
    "rating": null,
    "reviews": 0,
    "discount": 0,
    "oldPrice": null,
-   "localImage": "img/boffer1577807164.jpg"
+   "localImage": "img/bproduct5670062.jpg"
   },
   {
    "key": "boffer1457772153",
@@ -3865,22 +3847,6 @@ window.KEYBOARDS = {
    "oldPrice": 443.17,
    "discount": 12,
    "localImage": "img/k732611.jpg"
-  },
-  {
-   "key": "boffer1516992915",
-   "name": "Teclado mecânico para jogos Camiysn 60% com interruptores vermelhos",
-   "price": 392.36,
-   "store": "Magazine Luiza",
-   "url": "https://www.buscape.com.br/lead?oid=1516992915",
-   "image": "https://image.zst.com.br/C9218E808F120E20A45D02ADF6151B44_375_375.jpg",
-   "offers": 0,
-   "type": "mecanico",
-   "brand": "Camiysn",
-   "rating": null,
-   "reviews": 0,
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/boffer1516992915.jpg"
   },
   {
    "key": "bproduct5674278",
@@ -4008,22 +3974,6 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": "img/boffer1485448233.jpg"
-  },
-  {
-   "key": "bproduct5670062",
-   "name": "Controle Dualsense PS5 sem Fio - Sony",
-   "price": 399.9,
-   "store": "Amazon",
-   "url": "https://www.buscape.com.br/controle-joystick/controle-ps5-sem-fio-dualsense-sony",
-   "image": "https://image.zst.com.br/5E0CB3B2E1E276DB4AD7F39A888F70C4_235_235.jpg",
-   "offers": 5,
-   "type": "controle-ps",
-   "brand": "Sony",
-   "rating": null,
-   "reviews": 0,
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/bproduct5670062.jpg"
   },
   {
    "key": "k904354",
@@ -4413,6 +4363,22 @@ window.KEYBOARDS = {
    "localImage": "img/k632651.jpg"
   },
   {
+   "key": "boffer1534372827",
+   "name": "Controlador com fio Gamepad GameSir G7 SE para Xbox Series XS",
+   "price": 447.69,
+   "store": "Magazine Luiza",
+   "url": "https://www.buscape.com.br/lead?oid=1534372827",
+   "image": "https://image.zst.com.br/4E96566FAA8644BE419E5458E1E2E75B_375_375.jpg",
+   "offers": 0,
+   "type": "controle-xbox",
+   "brand": "GameSir",
+   "rating": null,
+   "reviews": 0,
+   "discount": 0,
+   "oldPrice": null,
+   "localImage": "img/boffer1534372827.jpg"
+  },
+  {
    "key": "boffer1578134401",
    "name": "Controle PS5 sem fio DualSense Cosmic Red Sony",
    "price": 449,
@@ -4511,7 +4477,7 @@ window.KEYBOARDS = {
   {
    "key": "boffer1450651525",
    "name": "EPOMAKER Teclado magnético Aula WIN60 HE 60% com fio com acionamento | Taxa de pesquisa de 8000 Hz, interruptores de efeito Hall, troca a quente, para jogos FPS (preto)",
-   "price": 454.78,
+   "price": 455.4,
    "store": "Amazon",
    "url": "https://www.buscape.com.br/lead?oid=1450651525",
    "image": "https://image.zst.com.br/A9ED9034194A84E43D7DCC899883129D_375_375.jpg",
@@ -4538,22 +4504,6 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": "img/k518745.jpg"
-  },
-  {
-   "key": "boffer1537870579",
-   "name": "Teclado mecânico para jogos Ussixchare 60%, RGB, Red Switch",
-   "price": 460.57,
-   "store": "Magazine Luiza",
-   "url": "https://www.buscape.com.br/lead?oid=1537870579",
-   "image": "https://image.zst.com.br/6FEF5D6B93C7DD64FFBF85E56C97A2E5_375_375.jpg",
-   "offers": 0,
-   "type": "mecanico",
-   "brand": "Ussixchare",
-   "rating": null,
-   "reviews": 0,
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/boffer1537870579.jpg"
   },
   {
    "key": "boffer1558051997",
@@ -4585,21 +4535,6 @@ window.KEYBOARDS = {
    "oldPrice": 499,
    "discount": 7,
    "localImage": "img/k475807.jpg"
-  },
-  {
-   "key": "k319409",
-   "name": "Controle PS5 Sem Fio DualSense, Sony - Starlight Blue",
-   "price": 465.92,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/319409",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/319409/xlarge/Controle-PS5-Sem-Fio-DualSense-Sony-Starlight-Blue_1792065514.jpg",
-   "brand": "Sony",
-   "rating": 5,
-   "reviews": 5,
-   "type": "controle-ps",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k319409.jpg"
   },
   {
    "key": "boffer1548050752",
@@ -4805,6 +4740,21 @@ window.KEYBOARDS = {
    "localImage": "img/k1083321.jpg"
   },
   {
+   "key": "k1074726",
+   "name": "Controle Joystick Sem Fio Microsoft XBOX Wireless Controller Series X|s Series X E S Pulse Red",
+   "price": 499.9,
+   "store": "KaBuM",
+   "url": "https://www.kabum.com.br/produto/1074726",
+   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1074726/xlarge/Controle-Joystick-Sem-Fio-Microsoft-XBOX-Wireless-Controller-Series-X-s-Series-X-E-S-Pulse-Red_1790021620.jpg",
+   "brand": "Microsoft",
+   "rating": null,
+   "reviews": 0,
+   "type": "controle-xbox",
+   "discount": 0,
+   "oldPrice": null,
+   "localImage": "img/k1074726.jpg"
+  },
+  {
    "key": "k402696",
    "name": "Controle Ps5 Sony Sem Fio Dualsense Camouflage Gray",
    "price": 499.9,
@@ -4866,21 +4816,6 @@ window.KEYBOARDS = {
    "localImage": "img/k496894.jpg"
   },
   {
-   "key": "k904348",
-   "name": "Mouse Gamer sem Fio Attack Shark X3Pro 4K/8K, Tri-Mode, 26.000 DPI, Sensor Óptico PAW3395, 7 Botões - Preto",
-   "price": 499.99,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/904348",
-   "image": "https://images.kabum.com.br/produtos/fotos/904348/mouse-gamer-sem-fio-attack-shark-x3pro-black_1767960898_original.jpg",
-   "brand": "Attack Shark",
-   "rating": 4.7,
-   "reviews": 5,
-   "type": "mouse",
-   "oldPrice": 555.54,
-   "discount": 10,
-   "localImage": "img/k904348.jpg"
-  },
-  {
    "key": "k904350",
    "name": "Mouse Gamer sem Fio Attack Shark X3Pro 4K/8K, Tri-Mode, 26.000 DPI, Sensor Óptico PAW3395, 7 Botões - Vermelho",
    "price": 499.99,
@@ -4894,6 +4829,21 @@ window.KEYBOARDS = {
    "oldPrice": 555.54,
    "discount": 10,
    "localImage": "img/k904350.jpg"
+  },
+  {
+   "key": "k904348",
+   "name": "Mouse Gamer sem Fio Attack Shark X3Pro 4K/8K, Tri-Mode, 26.000 DPI, Sensor Óptico PAW3395, 7 Botões - Preto",
+   "price": 499.99,
+   "store": "KaBuM",
+   "url": "https://www.kabum.com.br/produto/904348",
+   "image": "https://images.kabum.com.br/produtos/fotos/904348/mouse-gamer-sem-fio-attack-shark-x3pro-black_1767960898_original.jpg",
+   "brand": "Attack Shark",
+   "rating": 4.7,
+   "reviews": 5,
+   "type": "mouse",
+   "oldPrice": 555.54,
+   "discount": 10,
+   "localImage": "img/k904348.jpg"
   },
   {
    "key": "k904349",
@@ -4959,22 +4909,6 @@ window.KEYBOARDS = {
    "localImage": "img/boffer1579322351.jpg"
   },
   {
-   "key": "boffer1534372827",
-   "name": "Controlador com fio Gamepad GameSir G7 SE para Xbox Series XS",
-   "price": 503.96,
-   "store": "Magazine Luiza",
-   "url": "https://www.buscape.com.br/lead?oid=1534372827",
-   "image": "https://image.zst.com.br/4E96566FAA8644BE419E5458E1E2E75B_375_375.jpg",
-   "offers": 0,
-   "type": "controle-xbox",
-   "brand": "GameSir",
-   "rating": null,
-   "reviews": 0,
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/boffer1534372827.jpg"
-  },
-  {
    "key": "boffer1534858449",
    "name": "Controlador GameSir G7 SE Blue Wired Xbox para PC/Xbox Series",
    "price": 508.64,
@@ -4991,19 +4925,19 @@ window.KEYBOARDS = {
    "localImage": "img/boffer1534858449.jpg"
   },
   {
-   "key": "k523079",
-   "name": "Controle Microsoft Xbox Carbon Black, Sem Fio, Para Xbox Series X E S",
+   "key": "k1075658",
+   "name": "Controle Joystick Sem Fio Microsoft XBOX Wireless Controller Series X|s Series X E S Electric Volt",
    "price": 519.9,
    "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/523079",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/523079/xlarge/Controle-Microsoft-Xbox-Carbon-Black-Sem-Fio-Para-Xbox-Series-X-E-S_1791984819.jpg",
+   "url": "https://www.kabum.com.br/produto/1075658",
+   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1075658/xlarge/Controle-Joystick-Sem-Fio-Microsoft-XBOX-Wireless-Controller-Series-X-s-Series-X-E-S-Electric-Volt_1790191730.jpg",
    "brand": "Microsoft",
    "rating": null,
    "reviews": 0,
    "type": "controle-xbox",
    "discount": 0,
    "oldPrice": null,
-   "localImage": "img/k523079.jpg"
+   "localImage": "img/k1075658.jpg"
   },
   {
    "key": "boffer1455796558",
@@ -5038,20 +4972,20 @@ window.KEYBOARDS = {
    "localImage": "img/boffer1579006511.jpg"
   },
   {
-   "key": "boffer1443528094",
-   "name": "ATTACK SHARK Teclado para jogos X68 HE 60% com fio, acionamento rápido, ponto de atuação ajustável, comutador magnético 8K Hz, teclas PBT para Win/Mac, teclado mecânico RGB com fio com cabo enrolado",
-   "price": 529.1,
-   "store": "Amazon",
-   "url": "https://www.buscape.com.br/lead?oid=1443528094",
-   "image": "https://image.zst.com.br/CCD9DF974B03C9EB59855121CD09EB7D_375_375.jpg",
+   "key": "boffer1584140397",
+   "name": "Teclado Gamer DAREU COOL60 60% Hall Effect RGB com Hotswap",
+   "price": 529.92,
+   "store": "Magazine Luiza",
+   "url": "https://www.buscape.com.br/lead?oid=1584140397",
+   "image": "https://image.zst.com.br/5B167297A24A41A4632FC0662840DB54_375_375.jpg",
    "offers": 0,
    "type": "magnetico",
-   "brand": "Attack Shark",
+   "brand": "Dareu",
    "rating": null,
    "reviews": 0,
    "discount": 0,
    "oldPrice": null,
-   "localImage": "img/boffer1443528094.jpg"
+   "localImage": "img/boffer1584140397.jpg"
   },
   {
    "key": "k632650",
@@ -5084,20 +5018,20 @@ window.KEYBOARDS = {
    "localImage": "img/k588613.jpg"
   },
   {
-   "key": "boffer1584140397",
-   "name": "Teclado Gamer DAREU COOL60 60% Hall Effect RGB com Hotswap",
-   "price": 531.76,
-   "store": "Magazine Luiza",
-   "url": "https://www.buscape.com.br/lead?oid=1584140397",
-   "image": "https://image.zst.com.br/5B167297A24A41A4632FC0662840DB54_375_375.jpg",
+   "key": "boffer1443528094",
+   "name": "ATTACK SHARK Teclado para jogos X68 HE 60% com fio, acionamento rápido, ponto de atuação ajustável, comutador magnético 8K Hz, teclas PBT para Win/Mac, teclado mecânico RGB com fio com cabo enrolado",
+   "price": 531.99,
+   "store": "Amazon",
+   "url": "https://www.buscape.com.br/lead?oid=1443528094",
+   "image": "https://image.zst.com.br/CCD9DF974B03C9EB59855121CD09EB7D_375_375.jpg",
    "offers": 0,
    "type": "magnetico",
-   "brand": "Dareu",
+   "brand": "Attack Shark",
    "rating": null,
    "reviews": 0,
    "discount": 0,
    "oldPrice": null,
-   "localImage": "img/boffer1584140397.jpg"
+   "localImage": "img/boffer1443528094.jpg"
   },
   {
    "key": "k527108",
@@ -5129,6 +5063,22 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": "img/boffer1558060244.jpg"
+  },
+  {
+   "key": "boffer1491814189",
+   "name": "Teclado EPOMAKER Aula WIN60 HE 60% com fio magnético preto",
+   "price": 535.68,
+   "store": "Magazine Luiza",
+   "url": "https://www.buscape.com.br/lead?oid=1491814189",
+   "image": "https://image.zst.com.br/399054702BFD5EBE04B988A20A0A6F92_375_375.jpg",
+   "offers": 0,
+   "type": "magnetico",
+   "brand": "Aula",
+   "rating": null,
+   "reviews": 0,
+   "discount": 0,
+   "oldPrice": null,
+   "localImage": "img/boffer1491814189.jpg"
   },
   {
    "key": "k1092428",
@@ -5295,22 +5245,6 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": "img/k581892.jpg"
-  },
-  {
-   "key": "boffer1563262017",
-   "name": "Teclado Mecânico Gamer Husky Blizzard, 60%, RGB, Switch Gateron Brown,",
-   "price": 562.09,
-   "store": "Magazine Luiza",
-   "url": "https://www.buscape.com.br/lead?oid=1563262017",
-   "image": "https://image.zst.com.br/935E9CB6B85ABC57F85DFD0D43D520B4_375_375.jpg",
-   "offers": 0,
-   "type": "mecanico",
-   "brand": "Husky",
-   "rating": null,
-   "reviews": 0,
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/boffer1563262017.jpg"
   },
   {
    "key": "boffer1504079566",
@@ -5485,6 +5419,22 @@ window.KEYBOARDS = {
    "localImage": "img/k1060374.jpg"
   },
   {
+   "key": "boffer1507274455",
+   "name": "AULA Hero 68 HE 60% Teclado Gamer com Fio, Teclado com Switch Magnético de Efeito Hall com Taxa de Polling de 8K Hz, Teclas PBT com Impressão Lateral, Caixa de Luz com Backlight RGB",
+   "price": 599.81,
+   "store": "Amazon",
+   "url": "https://www.buscape.com.br/lead?oid=1507274455",
+   "image": "https://image.zst.com.br/5E6E7C68BECC00226C6CAD877764DB0E_375_375.jpg",
+   "offers": 0,
+   "type": "magnetico",
+   "brand": "Aula",
+   "rating": null,
+   "reviews": 0,
+   "discount": 0,
+   "oldPrice": null,
+   "localImage": "img/boffer1507274455.jpg"
+  },
+  {
    "key": "boffer1570506576",
    "name": "Controle para PS5 sem Fio Access Sony Branco, Branco",
    "price": 599.9,
@@ -5577,22 +5527,6 @@ window.KEYBOARDS = {
    "localImage": "img/boffer1469499447.jpg"
   },
   {
-   "key": "boffer1457091215",
-   "name": "Teclado para jogos Hykekit x FGG MADLIONS MAD 60 HE RGB 60% - Hyekit",
-   "price": 603.58,
-   "store": "Magazine Luiza",
-   "url": "https://www.buscape.com.br/lead?oid=1457091215",
-   "image": "https://image.zst.com.br/A3FC42584B0C454CDE478820CA43CC12_375_375.jpg",
-   "offers": 0,
-   "type": "magnetico",
-   "brand": "Hykekit",
-   "rating": null,
-   "reviews": 0,
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/boffer1457091215.jpg"
-  },
-  {
    "key": "boffer1362530586",
    "name": "GameSir G7 SE Blue Wired Xbox Controller for PC, Xbox Series X/S, Xbox One, Officially Licensed Hall Effect Xbox Controller with 3.5mm Earphone Port, 2 Mappable Back Buttons,Anti Stick-Drift",
    "price": 604.26,
@@ -5641,6 +5575,22 @@ window.KEYBOARDS = {
    "localImage": "img/boffer1397202997.jpg"
   },
   {
+   "key": "boffer519091653",
+   "name": "Turtle Beach Recon Wired Game Controller with Enhanced Audio Features - White - Xbox Series X",
+   "price": 613.25,
+   "store": "Amazon",
+   "url": "https://www.buscape.com.br/lead?oid=519091653",
+   "image": "https://image.zst.com.br/CC8D65D4E1EED9C06BED4760042BC7DB_375_375.jpg",
+   "offers": 0,
+   "type": "controle-xbox",
+   "brand": "Turtle Beach",
+   "rating": null,
+   "reviews": 0,
+   "discount": 0,
+   "oldPrice": null,
+   "localImage": "img/boffer519091653.jpg"
+  },
+  {
    "key": "k1008209",
    "name": "Controle Ps5 Sony Sem Fio Dualsense Camouflage Gray",
    "price": 615.53,
@@ -5670,22 +5620,6 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": "img/bproduct3039814.jpg"
-  },
-  {
-   "key": "boffer519091653",
-   "name": "Turtle Beach Recon Wired Game Controller with Enhanced Audio Features - White - Xbox Series X",
-   "price": 619.88,
-   "store": "Amazon",
-   "url": "https://www.buscape.com.br/lead?oid=519091653",
-   "image": "https://image.zst.com.br/CC8D65D4E1EED9C06BED4760042BC7DB_375_375.jpg",
-   "offers": 0,
-   "type": "controle-xbox",
-   "brand": "Turtle Beach",
-   "rating": null,
-   "reviews": 0,
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/boffer519091653.jpg"
   },
   {
    "key": "k134590",
@@ -5796,22 +5730,6 @@ window.KEYBOARDS = {
    "localImage": "img/boffer1443526138.jpg"
   },
   {
-   "key": "bproduct12565817",
-   "name": "Mouse Gamer Óptico sem Fio Pro X Superlight 2 - Logitech",
-   "price": 652.46,
-   "store": "Amazon",
-   "url": "https://www.buscape.com.br/mouse/mouse-gamer-optico-sem-fio-pro-x-superlight-2-logitech",
-   "image": "https://image.zst.com.br/6CF2B6F75C6F57E2B1D46CCBEDCB2D93_235_235.jpg",
-   "offers": 6,
-   "type": "mouse",
-   "brand": "Logitech",
-   "rating": null,
-   "reviews": 0,
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/bproduct12565817.jpg"
-  },
-  {
    "key": "boffer1481905043",
    "name": "EPOMAKER Teclado magnético AULA WIN60 HE 60% com fio com atuação ajustável, taxa de pesquisa de 8000 Hz, interruptores de efeito Hall, troca a quente, para jogos FPS (cinza e amarelo)",
    "price": 654.85,
@@ -5873,22 +5791,6 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": "img/k624529.jpg"
-  },
-  {
-   "key": "boffer1507274455",
-   "name": "AULA Hero 68 HE 60% Teclado Gamer com Fio, Teclado com Switch Magnético de Efeito Hall com Taxa de Polling de 8K Hz, Teclas PBT com Impressão Lateral, Caixa de Luz com Backlight RGB",
-   "price": 686.24,
-   "store": "Amazon",
-   "url": "https://www.buscape.com.br/lead?oid=1507274455",
-   "image": "https://image.zst.com.br/5E6E7C68BECC00226C6CAD877764DB0E_375_375.jpg",
-   "offers": 0,
-   "type": "magnetico",
-   "brand": "Aula",
-   "rating": null,
-   "reviews": 0,
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/boffer1507274455.jpg"
   },
   {
    "key": "boffer1571668915",
@@ -6148,8 +6050,8 @@ window.KEYBOARDS = {
    "rating": 5,
    "reviews": 5,
    "type": "mouse",
-   "oldPrice": 888.88,
-   "discount": 10,
+   "discount": 0,
+   "oldPrice": null,
    "localImage": "img/k1021426.jpg"
   },
   {
@@ -6187,7 +6089,7 @@ window.KEYBOARDS = {
   {
    "key": "bproduct13815635",
    "name": "Mouse Gamer Logitech G502 Hero - Preto",
-   "price": 848.95,
+   "price": 844.55,
    "store": "Magazine Luiza",
    "url": "https://www.buscape.com.br/mouse/mouse-gamer-logitech-g502-hero-preto",
    "image": "https://image.zst.com.br/8DC3426AF14C79D4820A9403F52C3558_235_235.jpg",
@@ -6248,21 +6150,6 @@ window.KEYBOARDS = {
    "localImage": "img/k652883.jpg"
   },
   {
-   "key": "k921174",
-   "name": "Teclado Gamer Óptico Razer Huntsman Mini, RGB, Switch Clicky Roxo, Formato 60%, Cabo USB-C Destacável, Alumínio Mercury Branco - RZ03-03393300",
-   "price": 899.99,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/921174",
-   "image": "https://images.kabum.com.br/produtos/fotos/921174/teclado-gamer-razer-huntsman-mini-60-rgb-chroma-switches-opticos-mercury-rz03-03393300-r3u1_1785875014_original.jpg",
-   "brand": "Razer",
-   "rating": null,
-   "reviews": 0,
-   "type": "mecanico",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k921174.jpg"
-  },
-  {
    "key": "k998457",
    "name": "Mouse Gamer Sem Fio Razer Viper V3 Pro SE, 35000 DPI, Ultra-Leve, Edição Especial, Preto - RZ01-04550100",
    "price": 899.99,
@@ -6288,24 +6175,9 @@ window.KEYBOARDS = {
    "rating": 4.9,
    "reviews": 5,
    "type": "mouse",
-   "oldPrice": 947.36,
-   "discount": 5,
-   "localImage": "img/k652884.jpg"
-  },
-  {
-   "key": "k652885",
-   "name": "Mouse Gamer Sem Fio Logitech G PRO 2 com Lightspeed, RGB Lightsync, Ambidestro, 4 Botões Programáveis, DPI de 32K, Rosa Magenta - 910-007308",
-   "price": 899.99,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/652885",
-   "image": "https://images.kabum.com.br/produtos/fotos/652885/mouse-gamer-sem-fio-logitech-g-pro-2-com-lightspeed-rgb-lightsync-ambidestro-4-botoes-programaveis-dpi-de-32k-rosa-magenta-910-007308_1779372709_original.jpg",
-   "brand": "Logitech",
-   "rating": 5,
-   "reviews": 5,
-   "type": "mouse",
    "discount": 0,
    "oldPrice": null,
-   "localImage": "img/k652885.jpg"
+   "localImage": "img/k652884.jpg"
   },
   {
    "key": "k998454",
@@ -6321,6 +6193,21 @@ window.KEYBOARDS = {
    "oldPrice": 999.99,
    "discount": 10,
    "localImage": "img/k998454.jpg"
+  },
+  {
+   "key": "k652885",
+   "name": "Mouse Gamer Sem Fio Logitech G PRO 2 com Lightspeed, RGB Lightsync, Ambidestro, 4 Botões Programáveis, DPI de 32K, Rosa Magenta - 910-007308",
+   "price": 899.99,
+   "store": "KaBuM",
+   "url": "https://www.kabum.com.br/produto/652885",
+   "image": "https://images.kabum.com.br/produtos/fotos/652885/mouse-gamer-sem-fio-logitech-g-pro-2-com-lightspeed-rgb-lightsync-ambidestro-4-botoes-programaveis-dpi-de-32k-rosa-magenta-910-007308_1779372709_original.jpg",
+   "brand": "Logitech",
+   "rating": 5,
+   "reviews": 5,
+   "type": "mouse",
+   "oldPrice": 1022.72,
+   "discount": 12,
+   "localImage": "img/k652885.jpg"
   },
   {
    "key": "boffer1268915967",
@@ -6615,21 +6502,6 @@ window.KEYBOARDS = {
    "localImage": "img/k948297.jpg"
   },
   {
-   "key": "k419297",
-   "name": "Controle Sony Dualsense Edge Playstation 5, Preto E Branco - Cfi-Zcp1wy",
-   "price": 1300,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/419297",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/419297/xlarge/Controle-Sony-Dualsense-Edge-Playstation-5-Preto-E-Branco-Cfi-Zcp1wy_1793311420.jpg",
-   "brand": "Sony",
-   "rating": null,
-   "reviews": 0,
-   "type": "controle-ps",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k419297.jpg"
-  },
-  {
    "key": "k401293",
    "name": "Controle Sony Dualsense Edge PS5, Sem Fio, Preto e Branco - CFI-ZCP1WY",
    "price": 1394.07,
@@ -6691,6 +6563,21 @@ window.KEYBOARDS = {
    "localImage": "img/k1006946.jpg"
   },
   {
+   "key": "k419297",
+   "name": "Controle Sony Dualsense Edge Playstation 5, Preto E Branco - Cfi-Zcp1wy",
+   "price": 1513.95,
+   "store": "KaBuM",
+   "url": "https://www.kabum.com.br/produto/419297",
+   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/419297/xlarge/Controle-Sony-Dualsense-Edge-Playstation-5-Preto-E-Branco-Cfi-Zcp1wy_1793311420.jpg",
+   "brand": "Sony",
+   "rating": null,
+   "reviews": 0,
+   "type": "controle-ps",
+   "discount": 0,
+   "oldPrice": null,
+   "localImage": "img/k419297.jpg"
+  },
+  {
    "key": "boffer1582101477",
    "name": "Controle PS 5 Dualsense Edge Profissional Competição Original Sony, PS",
    "price": 1527.3,
@@ -6725,7 +6612,7 @@ window.KEYBOARDS = {
   {
    "key": "bproduct757929",
    "name": "Volante G920 Driving Force Xbox One PC - Logitech",
-   "price": 1580,
+   "price": 1599,
    "store": "Amazon",
    "url": "https://www.buscape.com.br/controle-joystick/cockpit-xbox-one-pc-g920-driving-force-logitech",
    "image": "https://image.zst.com.br/5CD2A3E23BDCE5BD166CB0CC5D9CF287_235_235.jpg",
@@ -6772,7 +6659,7 @@ window.KEYBOARDS = {
   {
    "key": "bproduct6591078",
    "name": "Controle Elite Series 2 Xbox One PC sem Fio - Microsoft",
-   "price": 1699,
+   "price": 1686.54,
    "store": "Amazon",
    "url": "https://www.buscape.com.br/controle-joystick/controle-xbox-one-pc-sem-fio-elite-series-2-microsoft",
    "image": "https://image.zst.com.br/4BB8BCBA02931B9FAF26ECF8364DEB51_235_235.jpg",
@@ -6811,9 +6698,24 @@ window.KEYBOARDS = {
    "rating": null,
    "reviews": 0,
    "type": "mouse",
-   "oldPrice": 1888.88,
-   "discount": 10,
+   "discount": 0,
+   "oldPrice": null,
    "localImage": "img/k1077200.jpg"
+  },
+  {
+   "key": "k1077201",
+   "name": "Mouse Gamer Sem Fio Logitech G PRO X3 SUPERSTRIKE LIGHTSPEED, 59 g, Taxa de Atualização até 8 kHz, Botões Programáveis, Magenta - 910-007869",
+   "price": 1699.99,
+   "store": "KaBuM",
+   "url": "https://www.kabum.com.br/produto/1077201",
+   "image": "https://images.kabum.com.br/produtos/fotos/1077201/mouse-gamer-sem-fio-logitech-g-pro-x3-superstrike-lightspeed-59-g-taxa-de-atualizacao-ate-8-khz-botoes-programaveis-magenta-910-007869_1793108075_original.jpg",
+   "brand": "Logitech",
+   "rating": null,
+   "reviews": 0,
+   "type": "mouse",
+   "discount": 0,
+   "oldPrice": null,
+   "localImage": "img/k1077201.jpg"
   },
   {
    "key": "boffer1498764546",
@@ -6847,19 +6749,19 @@ window.KEYBOARDS = {
    "localImage": "img/k507595.jpg"
   },
   {
-   "key": "k1069303",
-   "name": "Mouse Gamer Sem Fio Razer Naga V3 Pro Tri-modo, 23 Botões Programáveis E 3 Placas Laterais - Preto",
-   "price": 1889.99,
+   "key": "k476390",
+   "name": "Controle Microsoft Elite Series 2 Branco - Xbox One / Xbox Series",
+   "price": 1851.23,
    "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/1069303",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1069303/xlarge/Mouse-Gamer-Sem-Fio-Razer-Naga-V3-Pro-Tri-modo-23-Bot-es-Program-veis-E-3-Placas-Laterais-Preto_1796817515.jpg",
-   "brand": "Razer",
+   "url": "https://www.kabum.com.br/produto/476390",
+   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/476390/xlarge/Controle-Microsoft-Elite-Series-2-Branco-Xbox-One-Xbox-Series_1744464627.jpg",
+   "brand": "Microsoft",
    "rating": null,
    "reviews": 0,
-   "type": "mouse",
-   "oldPrice": 2099.99,
-   "discount": 10,
-   "localImage": "img/k1069303.jpg"
+   "type": "controle-xbox",
+   "discount": 0,
+   "oldPrice": null,
+   "localImage": "img/k476390.jpg"
   },
   {
    "key": "k1075525",
@@ -6890,6 +6792,21 @@ window.KEYBOARDS = {
    "discount": 15,
    "type": "mecanico",
    "localImage": "img/k133053.jpg"
+  },
+  {
+   "key": "k1069303",
+   "name": "Mouse Gamer Sem Fio Razer Naga V3 Pro Tri-modo, 23 Botões Programáveis E 3 Placas Laterais - Preto",
+   "price": 1899.99,
+   "store": "KaBuM",
+   "url": "https://www.kabum.com.br/produto/1069303",
+   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1069303/xlarge/Mouse-Gamer-Sem-Fio-Razer-Naga-V3-Pro-Tri-modo-23-Bot-es-Program-veis-E-3-Placas-Laterais-Preto_1796817515.jpg",
+   "brand": "Razer",
+   "rating": null,
+   "reviews": 0,
+   "type": "mouse",
+   "discount": 0,
+   "oldPrice": null,
+   "localImage": "img/k1069303.jpg"
   },
   {
    "key": "boffer1579452718",
@@ -6953,21 +6870,6 @@ window.KEYBOARDS = {
    "discount": 0,
    "oldPrice": null,
    "localImage": "img/boffer1579396208.jpg"
-  },
-  {
-   "key": "k1087436",
-   "name": "Mouse Gamer Sem Fio Logitech G Pro X3 Superstrike Lightspeed, 59g, 8k - Preto",
-   "price": 2199.99,
-   "store": "KaBuM",
-   "url": "https://www.kabum.com.br/produto/1087436",
-   "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1087436/xlarge/Mouse-Gamer-Sem-Fio-Logitech-G-Pro-X3-Superstrike-Lightspeed-59g-8k-Preto_1796817513.jpg",
-   "brand": "Logitech",
-   "rating": null,
-   "reviews": 0,
-   "type": "mouse",
-   "discount": 0,
-   "oldPrice": null,
-   "localImage": "img/k1087436.jpg"
   },
   {
    "key": "bproduct5674884",
